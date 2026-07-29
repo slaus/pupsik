@@ -1,0 +1,722 @@
+[
+  {
+    "id": "7841197",
+    "parentId": null,
+    "name": "Дитяча кімната",
+    "slug": "dytyacha-kimnata"
+  },
+  {
+    "id": "3245101",
+    "parentId": "7841197",
+    "name": "Сповивальні столи",
+    "slug": "spovyvalni-stoly"
+  },
+  {
+    "id": "3248678",
+    "parentId": null,
+    "name": "Дитячі меблі",
+    "slug": "dytyachi-mebli"
+  },
+  {
+    "id": "3244813",
+    "parentId": "3248678",
+    "name": "Аксесуари для меблів",
+    "slug": "aksesuary-dlya-mebliv"
+  },
+  {
+    "id": "3244969",
+    "parentId": "3248678",
+    "name": "Вішалки",
+    "slug": "vishalky"
+  },
+  {
+    "id": "3244876",
+    "parentId": "3248678",
+    "name": "Дитячі дивани",
+    "slug": "dytyachi-dyvany"
+  },
+  {
+    "id": "3244852",
+    "parentId": "3248678",
+    "name": "Дитячі килими",
+    "slug": "dytyachi-kylymy"
+  },
+  {
+    "id": "3237825",
+    "parentId": "3248678",
+    "name": "Дитячі ліжка",
+    "slug": "dytyachi-lizhka"
+  },
+  {
+    "id": "3244699",
+    "parentId": "3248678",
+    "name": "Дитячі стільці",
+    "slug": "dytyachi-stiltsi"
+  },
+  {
+    "id": "3237667",
+    "parentId": "3248678",
+    "name": "Дитячі столи",
+    "slug": "dytyachi-stoly"
+  },
+  {
+    "id": "3244977",
+    "parentId": "3248678",
+    "name": "Дитячі шафи",
+    "slug": "dytyachi-shafy"
+  },
+  {
+    "id": "16779",
+    "parentId": "3248678",
+    "name": "Збірні меблі",
+    "slug": "zbirni-mebli"
+  },
+  {
+    "id": "3245121",
+    "parentId": "3248678",
+    "name": "Кошики для іграшок",
+    "slug": "koshyky-dlya-ihrashok"
+  },
+  {
+    "id": "16778",
+    "parentId": "3248678",
+    "name": "Манежі",
+    "slug": "manezhi"
+  },
+  {
+    "id": "3245093",
+    "parentId": "3248678",
+    "name": "Полиці",
+    "slug": "polytsi"
+  },
+  {
+    "id": "3249634",
+    "parentId": "3248678",
+    "name": "Стелажі",
+    "slug": "stelazhi"
+  },
+  {
+    "id": "3249633",
+    "parentId": "3248678",
+    "name": "Стенди",
+    "slug": "stendy"
+  },
+  {
+    "id": "16761",
+    "parentId": "3248678",
+    "name": "Стільчики для годування",
+    "slug": "stilchyky-dlya-hoduvannya"
+  },
+  {
+    "id": "3237835",
+    "parentId": "3248678",
+    "name": "Тумбочки",
+    "slug": "tumbochky"
+  },
+  {
+    "id": "16770",
+    "parentId": null,
+    "name": "Для малюків",
+    "slug": "dlya-malyukiv"
+  },
+  {
+    "id": "16731",
+    "parentId": "16770",
+    "name": "Біговели",
+    "slug": "bihovely"
+  },
+  {
+    "id": "7764151",
+    "parentId": "16770",
+    "name": "Бізикуби",
+    "slug": "bizykuby"
+  },
+  {
+    "id": "3257308",
+    "parentId": "16770",
+    "name": "Бізіборди",
+    "slug": "bizibordy"
+  },
+  {
+    "id": "16757",
+    "parentId": "16770",
+    "name": "Брязкальця",
+    "slug": "bryazkaltsya"
+  },
+  {
+    "id": "3244644",
+    "parentId": "16770",
+    "name": "Велосипеди",
+    "slug": "velosypedy"
+  },
+  {
+    "id": "16746",
+    "parentId": "16770",
+    "name": "Гойдалки",
+    "slug": "hoydalky"
+  },
+  {
+    "id": "16786",
+    "parentId": "16770",
+    "name": "Горщики",
+    "slug": "horshchyky"
+  },
+  {
+    "id": "4603169",
+    "parentId": "16770",
+    "name": "Для малюків",
+    "slug": "dlya-malyukiv"
+  },
+  {
+    "id": "3261222",
+    "parentId": "16770",
+    "name": "Іграшки для ванної",
+    "slug": "ihrashky-dlya-vannoyi"
+  },
+  {
+    "id": "7764143",
+    "parentId": "16770",
+    "name": "Іграшки для малюків",
+    "slug": "ihrashky-dlya-malyukiv"
+  },
+  {
+    "id": "3272173",
+    "parentId": "16770",
+    "name": "Іграшки для пісочниці",
+    "slug": "ihrashky-dlya-pisochnytsi"
+  },
+  {
+    "id": "3295428",
+    "parentId": "16770",
+    "name": "Іграшки на коляску і ліжечко",
+    "slug": "ihrashky-na-kolyasku-i-lizhechko"
+  },
+  {
+    "id": "3244890",
+    "parentId": "16770",
+    "name": "Ігрові комплекси",
+    "slug": "ihrovi-kompleksy"
+  },
+  {
+    "id": "16744",
+    "parentId": "16770",
+    "name": "Ігрові центри",
+    "slug": "ihrovi-tsentry"
+  },
+  {
+    "id": "35830",
+    "parentId": "16770",
+    "name": "Каталки",
+    "slug": "katalky"
+  },
+  {
+    "id": "16777",
+    "parentId": "16770",
+    "name": "Крісла-гойдалки",
+    "slug": "krisla-hoydalky"
+  },
+  {
+    "id": "16747",
+    "parentId": "16770",
+    "name": "Кубики",
+    "slug": "kubyky"
+  },
+  {
+    "id": "16749",
+    "parentId": "16770",
+    "name": "Лабіринти",
+    "slug": "labirynty"
+  },
+  {
+    "id": "7764140",
+    "parentId": "16770",
+    "name": "Мобілі",
+    "slug": "mobili"
+  },
+  {
+    "id": "16782",
+    "parentId": "16770",
+    "name": "Музичні іграшки",
+    "slug": "muzychni-ihrashky"
+  },
+  {
+    "id": "3295429",
+    "parentId": "16770",
+    "name": "М'які іграшки",
+    "slug": "myaki-ihrashky"
+  },
+  {
+    "id": "7764129",
+    "parentId": "16770",
+    "name": "Нічники",
+    "slug": "nichnyky"
+  },
+  {
+    "id": "16756",
+    "parentId": "16770",
+    "name": "Пазли",
+    "slug": "pazly"
+  },
+  {
+    "id": "35833",
+    "parentId": "16770",
+    "name": "Пірамідки",
+    "slug": "piramidky"
+  },
+  {
+    "id": "3262615",
+    "parentId": "16770",
+    "name": "Прорізувачі",
+    "slug": "prorizuvachi"
+  },
+  {
+    "id": "24786",
+    "parentId": "16770",
+    "name": "Рамки-вкладиші",
+    "slug": "ramky-vkladyshi"
+  },
+  {
+    "id": "3244674",
+    "parentId": "16770",
+    "name": "Самокати",
+    "slug": "samokaty"
+  },
+  {
+    "id": "18454",
+    "parentId": "16770",
+    "name": "Сортери",
+    "slug": "sortery"
+  },
+  {
+    "id": "16764",
+    "parentId": "16770",
+    "name": "Ходунки",
+    "slug": "khodunky"
+  },
+  {
+    "id": "35834",
+    "parentId": "16770",
+    "name": "Ходунки-каталки",
+    "slug": "khodunky-katalky"
+  },
+  {
+    "id": "24787",
+    "parentId": "16770",
+    "name": "Шнурівки",
+    "slug": "shnurivky"
+  },
+  {
+    "id": "16771",
+    "parentId": null,
+    "name": "Для навчального процесу",
+    "slug": "dlya-navchalnoho-protsesu"
+  },
+  {
+    "id": "21011",
+    "parentId": "16771",
+    "name": "Дошки",
+    "slug": "doshky"
+  },
+  {
+    "id": "609913",
+    "parentId": "16771",
+    "name": "Контейнери",
+    "slug": "konteynery"
+  },
+  {
+    "id": "1041015",
+    "parentId": "16771",
+    "name": "Модульні конструктори",
+    "slug": "modulni-konstruktory"
+  },
+  {
+    "id": "22683",
+    "parentId": "16771",
+    "name": "Набори для курсів навчання (STEAM)",
+    "slug": "nabory-dlya-kursiv-navchannya-steam"
+  },
+  {
+    "id": "1833755",
+    "parentId": "16771",
+    "name": "Набори для навчання",
+    "slug": "nabory-dlya-navchannya"
+  },
+  {
+    "id": "16772",
+    "parentId": null,
+    "name": "Іграшки",
+    "slug": "ihrashky"
+  },
+  {
+    "id": "7764148",
+    "parentId": "16772",
+    "name": "3D-ручки",
+    "slug": "3d-ruchky"
+  },
+  {
+    "id": "7764126",
+    "parentId": "16772",
+    "name": "Активні ігри",
+    "slug": "aktyvni-ihry"
+  },
+  {
+    "id": "3352029",
+    "parentId": "16772",
+    "name": "Активні та спортивні ігри",
+    "slug": "aktyvni-ta-sportyvni-ihry"
+  },
+  {
+    "id": "7778428",
+    "parentId": "16772",
+    "name": "Декоративна косметика",
+    "slug": "dekoratyvna-kosmetyka"
+  },
+  {
+    "id": "7778499",
+    "parentId": "16772",
+    "name": "Дитяча мозаїка",
+    "slug": "dytyacha-mozayika"
+  },
+  {
+    "id": "3259566",
+    "parentId": "16772",
+    "name": "Дитячі кухні та аксесуари",
+    "slug": "dytyachi-kukhni-ta-aksesuary"
+  },
+  {
+    "id": "35832",
+    "parentId": "16772",
+    "name": "Залізниці",
+    "slug": "zaliznytsi"
+  },
+  {
+    "id": "3258565",
+    "parentId": "16772",
+    "name": "Іграшкова зброя",
+    "slug": "ihrashkova-zbroya"
+  },
+  {
+    "id": "7779390",
+    "parentId": "16772",
+    "name": "Іграшкові машики і техніка",
+    "slug": "ihrashkovi-mashyky-i-tekhnika"
+  },
+  {
+    "id": "3250518",
+    "parentId": "16772",
+    "name": "Іграшкові машинки та техніка",
+    "slug": "ihrashkovi-mashynky-ta-tekhnika"
+  },
+  {
+    "id": "17724",
+    "parentId": "16772",
+    "name": "Ігрові набори",
+    "slug": "ihrovi-nabory"
+  },
+  {
+    "id": "7779312",
+    "parentId": "16772",
+    "name": "Ігрові набори",
+    "slug": "ihrovi-nabory"
+  },
+  {
+    "id": "7764146",
+    "parentId": "16772",
+    "name": "Ігрові фігурки",
+    "slug": "ihrovi-fihurky"
+  },
+  {
+    "id": "3258566",
+    "parentId": "16772",
+    "name": "Інтерактивні іграшки",
+    "slug": "interaktyvni-ihrashky"
+  },
+  {
+    "id": "5212781",
+    "parentId": "16772",
+    "name": "Картини за номерами",
+    "slug": "kartyny-za-nomeramy"
+  },
+  {
+    "id": "16783",
+    "parentId": "16772",
+    "name": "Конструктори",
+    "slug": "konstruktory"
+  },
+  {
+    "id": "7764127",
+    "parentId": "16772",
+    "name": "Лаки для нігтів",
+    "slug": "laky-dlya-nihtiv"
+  },
+  {
+    "id": "3226002",
+    "parentId": "16772",
+    "name": "Ляльки, набори для ляльок",
+    "slug": "lyalky-nabory-dlya-lyalok"
+  },
+  {
+    "id": "7764145",
+    "parentId": "16772",
+    "name": "Машинки та техніка",
+    "slug": "mashynky-ta-tekhnika"
+  },
+  {
+    "id": "35831",
+    "parentId": "16772",
+    "name": "Мольберти",
+    "slug": "molberty"
+  },
+  {
+    "id": "7816222",
+    "parentId": "16772",
+    "name": "Набір для творчості",
+    "slug": "nabir-dlya-tvorchosti"
+  },
+  {
+    "id": "3245655",
+    "parentId": "16772",
+    "name": "Набори для досліджень",
+    "slug": "nabory-dlya-doslidzhen"
+  },
+  {
+    "id": "3271923",
+    "parentId": "16772",
+    "name": "Набори для програмування",
+    "slug": "nabory-dlya-prohramuvannya"
+  },
+  {
+    "id": "18453",
+    "parentId": "16772",
+    "name": "Набори для творчості",
+    "slug": "nabory-dlya-tvorchosti"
+  },
+  {
+    "id": "3085415",
+    "parentId": "16772",
+    "name": "Набори натураліста",
+    "slug": "nabory-naturalista"
+  },
+  {
+    "id": "3085501",
+    "parentId": "16772",
+    "name": "Набори шпигуна",
+    "slug": "nabory-shpyhuna"
+  },
+  {
+    "id": "7778386",
+    "parentId": "16772",
+    "name": "Набори для виробів",
+    "slug": "nabory-dlya-vyrobiv"
+  },
+  {
+    "id": "7764147",
+    "parentId": "16772",
+    "name": "Навчальні іграшки",
+    "slug": "navchalni-ihrashky"
+  },
+  {
+    "id": "16752",
+    "parentId": "16772",
+    "name": "Настільні ігри",
+    "slug": "nastilni-ihry"
+  },
+  {
+    "id": "27329",
+    "parentId": "16772",
+    "name": "Наукові набори",
+    "slug": "naukovi-nabory"
+  },
+  {
+    "id": "3085703",
+    "parentId": "16772",
+    "name": "Оптичні прилади",
+    "slug": "optychni-prylady"
+  },
+  {
+    "id": "7764131",
+    "parentId": "16772",
+    "name": "Пазли-головоломки",
+    "slug": "pazly-holovolomky"
+  },
+  {
+    "id": "7764135",
+    "parentId": "16772",
+    "name": "Пальчиковий театр",
+    "slug": "palchykovyy-teatr"
+  },
+  {
+    "id": "5096193",
+    "parentId": "16772",
+    "name": "Парасольки",
+    "slug": "parasolky"
+  },
+  {
+    "id": "3035193",
+    "parentId": "16772",
+    "name": "Попередні",
+    "slug": "poperedni"
+  },
+  {
+    "id": "7764132",
+    "parentId": "16772",
+    "name": "Радіокеровані іграшки",
+    "slug": "radiokerovani-ihrashky"
+  },
+  {
+    "id": "7778372",
+    "parentId": "16772",
+    "name": "Малювання",
+    "slug": "malyuvannya"
+  },
+  {
+    "id": "16762",
+    "parentId": "16772",
+    "name": "Творчість",
+    "slug": "tvorchist"
+  },
+  {
+    "id": "7764144",
+    "parentId": "16772",
+    "name": "Трансформери",
+    "slug": "transformery"
+  },
+  {
+    "id": "7764142",
+    "parentId": "16772",
+    "name": "Фігурки",
+    "slug": "fihurky"
+  },
+  {
+    "id": "7802540",
+    "parentId": "16772",
+    "name": "Шпигунські набори",
+    "slug": "shpyhunski-nabory"
+  },
+  {
+    "id": "7764123",
+    "parentId": null,
+    "name": "Колекціонування",
+    "slug": "kolektsionuvannya"
+  },
+  {
+    "id": "18872",
+    "parentId": null,
+    "name": "Коляски та автокрісла",
+    "slug": "kolyasky-ta-avtokrisla"
+  },
+  {
+    "id": "18873",
+    "parentId": "18872",
+    "name": "Автокрісла",
+    "slug": "avtokrisla"
+  },
+  {
+    "id": "18875",
+    "parentId": "18872",
+    "name": "Аксесуари до автокрісел",
+    "slug": "aksesuary-do-avtokrisel"
+  },
+  {
+    "id": "24861",
+    "parentId": "18872",
+    "name": "Аксесуари до колясок",
+    "slug": "aksesuary-do-kolyasok"
+  },
+  {
+    "id": "16736",
+    "parentId": "18872",
+    "name": "Дитячі коляски",
+    "slug": "dytyachi-kolyasky"
+  },
+  {
+    "id": "7764122",
+    "parentId": null,
+    "name": "Прогулянка та активний відпочинок",
+    "slug": "prohulyanka-ta-aktyvnyy-vidpochynok"
+  },
+  {
+    "id": "7764133",
+    "parentId": "7764122",
+    "name": "Веломобілі",
+    "slug": "velomobili"
+  },
+  {
+    "id": "7764137",
+    "parentId": "7764122",
+    "name": "Захисне спорядження",
+    "slug": "zakhysne-sporyadzhennya"
+  },
+  {
+    "id": "7764139",
+    "parentId": "7764122",
+    "name": "Роликові ковзани",
+    "slug": "rolykovi-kovzany"
+  },
+  {
+    "id": "7764141",
+    "parentId": "7764122",
+    "name": "Рюкзаки та сумки",
+    "slug": "ryukzaky-ta-sumky"
+  },
+  {
+    "id": "7764130",
+    "parentId": "7764122",
+    "name": "Скейтборди",
+    "slug": "skeytbordy"
+  },
+  {
+    "id": "7764152",
+    "parentId": "7764122",
+    "name": "Толокари",
+    "slug": "tolokary"
+  },
+  {
+    "id": "7764120",
+    "parentId": null,
+    "name": "Прикраси та косметика",
+    "slug": "prykrasy-ta-kosmetyka"
+  },
+  {
+    "id": "7764138",
+    "parentId": "7764120",
+    "name": "Дитяча біжутерія",
+    "slug": "dytyacha-bizhuteriya"
+  },
+  {
+    "id": "7764121",
+    "parentId": null,
+    "name": "Догляд, гігієна та годування",
+    "slug": "dohlyad-hihiyena-ta-hoduvannya"
+  },
+  {
+    "id": "7764149",
+    "parentId": "7764121",
+    "name": "Гігієна для малюків",
+    "slug": "hihiyena-dlya-malyukiv"
+  },
+  {
+    "id": "7764134",
+    "parentId": "7764121",
+    "name": "Дитячий посуд",
+    "slug": "dytyachyy-posud"
+  },
+  {
+    "id": "7764136",
+    "parentId": "7764121",
+    "name": "Дитячі горщики",
+    "slug": "dytyachi-horshchyky"
+  },
+  {
+    "id": "7764128",
+    "parentId": "7764121",
+    "name": "Пустушки",
+    "slug": "pustushky"
+  },
+  {
+    "id": "7812836",
+    "parentId": "7764121",
+    "name": "Товари для мами",
+    "slug": "tovary-dlya-mamy"
+  }
+]
