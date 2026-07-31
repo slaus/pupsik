@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import Modal from "@/components/ui/Modal";
 import ShopingCart from "@/components/cart/ShopingCart";
 import CheckoutForm from "@/components/checkout/CheckoutForm";
+import Link from "next/link";
 
 export default function CheckoutPage() {
   const { cart, isLoaded, totalPrice, clearCart } = useCart();
@@ -121,9 +122,9 @@ export default function CheckoutPage() {
     <div>
       <nav className="text-sm text-gray-600 mb-4">
         <span>
-          <a className="hover:text-blue-500" href="/">
+          <Link className="hover:text-blue-500" href="/">
             Головна
-          </a>
+          </Link>
         </span>
         <span>
           {" "}

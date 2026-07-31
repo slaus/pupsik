@@ -3,9 +3,23 @@ import { readProducts, writeJSON, writeProgress, resetProgress } from '@/lib/dat
 import fs from 'fs';
 import path from 'path';
 import axios from 'axios';
+import http from 'http';
+import https from 'https';
 import pLimit from 'p-limit';
 
 const FAILED_IMAGES_PATH = path.join(process.cwd(), 'data', 'failed-images.json');
+
+const httpAgent = new http.Agent({ keepAlive: true, maxSockets: 8 });
+const httpsAgent = new https.Agent({ keepAlive: true, maxSockets: 8 });
+
+const httpClient = axios.create({
+  httpAgent,
+  httpsAgent,
+  headers: {
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+    Accept: 'image/avif,image/webp,image/apng,image/*,*/*;q=0.8',
+  },
+});
 
 function readFailedList() {
   try {
@@ -29,24 +43,35 @@ function writeFailedList(list) {
   }
 }
 
+function classifyError(e) {
+  if (e.response) return `HTTP ${e.response.status}`;
+  if (e.code) return e.code;
+  if (e.name === 'CanceledError' || e.name === 'AbortError') return 'TIMEOUT';
+  return e.message ? e.message.slice(0, 40) : 'UNKNOWN';
+}
+
+function isPermanentError(e) {
+  if (!e.response) return false;
+  const status = e.response.status;
+  return status === 404 || status === 410 || status === 403;
+}
+
 function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function downloadImage(url, filepathWithoutExt, retries = 3, timeout = 15000) {
-  const backoffs = [500, 1500, 3000];
+async function downloadImage(url, filepathWithoutExt, retries = 2, timeout = 15000) {
+  const backoffs = [500, 1500];
+  let lastErrorType = 'UNKNOWN';
   for (let i = 0; i < retries; i++) {
     const controller = new AbortController();
-    const timeoutId = setTimeout(() => controller.abort(), timeout + 2000);
+    const timeoutId = setTimeout(() => controller.abort(), timeout);
     try {
-      const response = await axios({
+      const response = await httpClient({
         url,
         responseType: 'stream',
         timeout,
         signal: controller.signal,
-        headers: {
-          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
-        },
       });
       clearTimeout(timeoutId);
 
@@ -55,11 +80,9 @@ async function downloadImage(url, filepathWithoutExt, retries = 3, timeout = 150
       if (contentType.includes('image/png')) ext = '.png';
       else if (contentType.includes('image/jpeg')) ext = '.jpg';
       else if (contentType.includes('image/webp')) ext = '.webp';
-      else if (contentType.includes('image/gif')) ext = '.gif';
-      else if (contentType.includes('image/svg+xml')) ext = '.svg';
       else {
         const urlExt = url.split('.').pop().split('?')[0].toLowerCase();
-        if (['jpg', 'jpeg', 'png', 'gif', 'webp', 'svg'].includes(urlExt)) {
+        if (['jpg', 'jpeg', 'png', 'webp'].includes(urlExt)) {
           ext = '.' + (urlExt === 'jpg' ? 'jpg' : urlExt);
         } else {
           ext = '.jpg';
@@ -73,17 +96,21 @@ async function downloadImage(url, filepathWithoutExt, retries = 3, timeout = 150
         writer.on('finish', resolve);
         writer.on('error', reject);
       });
-      return { success: true, ext };
+      return { success: true, ext, errorType: null };
     } catch (e) {
       clearTimeout(timeoutId);
-      if (i === retries - 1) {
-        console.error(`Failed to download ${url}:`, e.message);
-        return { success: false, ext: null };
+      lastErrorType = classifyError(e);
+      if (isPermanentError(e)) {
+        return { success: false, ext: null, errorType: lastErrorType };
       }
-      await sleep(backoffs[i] || 3000);
+      if (i === retries - 1) {
+        console.error(`Failed to download ${url}: ${lastErrorType}`);
+        return { success: false, ext: null, errorType: lastErrorType };
+      }
+      await sleep(backoffs[i] || 1500);
     }
   }
-  return { success: false, ext: null };
+  return { success: false, ext: null, errorType: lastErrorType };
 }
 
 export async function POST(request) {
@@ -117,14 +144,42 @@ export async function POST(request) {
     let downloaded = 0;
     let skipped = 0;
     let failed = 0;
+    let writing = false;
     const newFailedList = [];
+    const errorCounts = {};
 
-    const limit = pLimit(10);
+    const limit = pLimit(8);
+
+    const topErrorsString = () => {
+      const entries = Object.entries(errorCounts).sort((a, b) => b[1] - a[1]).slice(0, 3);
+      if (entries.length === 0) return '';
+      return ' [' + entries.map(([type, count]) => `${type}: ${count}`).join(', ') + ']';
+    };
+
+    const maybePersist = (force = false) => {
+      if (writing && !force) return;
+      if (processed % 50 === 0 || processed === total || force) {
+        writing = true;
+        try {
+          const progress = total > 0 ? Math.round((processed / total) * 100) : 100;
+          writeProgress({
+            progress: Math.min(progress, 95),
+            total: processed,
+            status: `Оброблено ${processed} з ${total} товарів, завантажено: ${downloaded}, пропущено: ${skipped}, помилок: ${failed}${topErrorsString()}`,
+          });
+          writeJSON('products.json', allProducts);
+        } finally {
+          writing = false;
+        }
+      }
+    };
 
     const processProduct = async (product) => {
       const id = product.id;
       const originalImages = product.originalImages || [];
       if (originalImages.length === 0) {
+        processed++;
+        maybePersist();
         return product;
       }
 
@@ -140,7 +195,7 @@ export async function POST(request) {
         const imgUrl = originalImages[i];
         const baseName = path.join(imagesDir, String(i));
 
-        const exts = ['.png', '.jpg', '.jpeg', '.webp', '.gif', '.svg'];
+        const exts = ['.png', '.jpg', '.jpeg', '.webp'];
         let found = false;
         for (const ext of exts) {
           const testPath = baseName + ext;
@@ -161,7 +216,9 @@ export async function POST(request) {
             return true;
           } else {
             failed++;
-            newFailedList.push({ productId: id, index: i, url: imgUrl });
+            const errType = result.errorType || 'UNKNOWN';
+            errorCounts[errType] = (errorCounts[errType] || 0) + 1;
+            newFailedList.push({ productId: id, index: i, url: imgUrl, error: errType });
             return false;
           }
         });
@@ -175,42 +232,27 @@ export async function POST(request) {
       }
 
       product.images = newLocalImages;
+
+      const idxInAll = allProducts.findIndex((p) => p.id === product.id);
+      if (idxInAll !== -1) {
+        allProducts[idxInAll] = product;
+      }
+
+      processed++;
+      maybePersist();
+
       return product;
     };
 
-    const chunkSize = 10;
-    for (let i = 0; i < productsToProcess.length; i += chunkSize) {
-      const chunk = productsToProcess.slice(i, i + chunkSize);
-      const chunkPromises = chunk.map((p) => processProduct(p));
-      const updatedChunk = await Promise.all(chunkPromises);
+    await Promise.allSettled(productsToProcess.map((product) => processProduct(product)));
 
-      for (let j = 0; j < updatedChunk.length; j++) {
-        const updatedProduct = updatedChunk[j];
-        const idxInAll = allProducts.findIndex((p) => p.id === updatedProduct.id);
-        if (idxInAll !== -1) {
-          allProducts[idxInAll] = updatedProduct;
-        }
-      }
-
-      processed += chunk.length;
-      if (processed % 20 === 0 || processed === total) {
-        const progress = total > 0 ? Math.round((processed / total) * 100) : 100;
-        writeProgress({
-          progress: Math.min(progress, 95),
-          total: processed,
-          status: `Оброблено ${processed} з ${total} товарів, завантажено: ${downloaded}, пропущено: ${skipped}, помилок: ${failed}`,
-        });
-        writeJSON('products.json', allProducts);
-      }
-    }
-
-    writeJSON('products.json', allProducts);
+    maybePersist(true);
     writeFailedList(newFailedList);
 
     writeProgress({
       progress: 100,
       total: processed,
-      status: `Готово! Перевірено ${processed} товарів, завантажено ${downloaded}, пропущено ${skipped}, помилок ${failed}`,
+      status: `Готово! Перевірено ${processed} товарів, завантажено ${downloaded}, пропущено ${skipped}, помилок ${failed}${topErrorsString()}`,
     });
 
     return NextResponse.json({
@@ -220,6 +262,7 @@ export async function POST(request) {
       failed,
       total: processed,
       failedCount: newFailedList.length,
+      errorCounts,
     });
   } catch (error) {
     console.error(error);

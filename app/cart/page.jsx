@@ -22,9 +22,9 @@ export default function CartPage() {
     <div>
       <nav className="text-sm text-gray-600 mb-4">
         <span>
-          <a className="hover:text-blue-500" href="/">
+          <Link className="hover:text-blue-500" href="/">
             Головна
-          </a>
+          </Link>
         </span>
         <span>
           {" "}
