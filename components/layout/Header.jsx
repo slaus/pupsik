@@ -5,7 +5,7 @@ import TopHeader from "./header/TopHeader";
 import BottomHeader from "./header/BottomHeader";
 import ScrollToTopButton from "../ui/ScrollToTopButton";
 
-export default function Header({ phone, categories }) {
+export default function Header({ categories }) {
   const topHeaderRef = useRef(null);
   const [topHeaderHeight, setTopHeaderHeight] = useState(0);
 
@@ -25,7 +25,7 @@ export default function Header({ phone, categories }) {
   return (
     <header className="bg-white shadow-sm">
       <div ref={topHeaderRef}>
-        <TopHeader phone={phone} />
+        <TopHeader />
       </div>
       <BottomHeader categories={categories} stickyThreshold={topHeaderHeight} />
       <ScrollToTopButton />

@@ -6,9 +6,10 @@ import {
   FACEBOOK_LINK,
   INSTAGRAM_LINK,
   PINTEREST_LINK,
+  SITE_TELEPHONE,
 } from "@/lib/constants";
 
-export default function Footer({ phone }) {
+export default function Footer() {
   return (
     <footer
       className="border-t mt-12 bg-cover bg-center bg-no-repeat"
@@ -26,10 +27,10 @@ export default function Footer({ phone }) {
           <p className="text-clamp-xs">
             Телефон:{" "}
             <a
-              href={`tel:${phone}`}
+              href={`tel:${SITE_TELEPHONE}`}
               className="hover:text-blue-500 transition-colors text-xl font-semibold"
             >
-              {phone}
+              {SITE_TELEPHONE}
             </a>
           </p>
           <p className="text-clamp-xs">

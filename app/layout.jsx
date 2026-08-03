@@ -2,7 +2,6 @@ import "./globals.css";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import {
-  PHONE_NUMBER,
   SITE_NAME,
   SITE_DESCRIPTION,
   SITE_KEYWORDS,
@@ -88,12 +87,12 @@ export default async function RootLayout({ children }) {
         <ToastProvider>
           <CartProvider>
             {!pathname.startsWith("/admin") && (
-              <Header phone={PHONE_NUMBER} categories={categories} />
+              <Header categories={categories} />
             )}
             <main className="flex-grow container mx-auto px-4 py-6">
               {children}
             </main>
-            {!pathname.startsWith("/admin") && <Footer phone={PHONE_NUMBER} />}
+            {!pathname.startsWith("/admin") && <Footer />}
           </CartProvider>
         </ToastProvider>
       </body>

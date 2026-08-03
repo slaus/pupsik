@@ -1,7 +1,8 @@
 import React from "react";
 import SearchBar from "../../search/SearchBar";
+import { SITE_TELEPHONE } from "@/lib/constants";
 
-const TopHeader = ({ phone }) => {
+const TopHeader = () => {
   return (
     <div
       className="bg-repeat-x"
@@ -18,10 +19,10 @@ const TopHeader = ({ phone }) => {
         </div>
         <SearchBar />
         <a
-          href={`tel:${phone}`}
+          href={`tel:${SITE_TELEPHONE}`}
           className="text-lg font-extrabold hidden md:block hover:text-blue-100"
         >
-          {phone}
+          {SITE_TELEPHONE}
         </a>
       </div>
     </div>

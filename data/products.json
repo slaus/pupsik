@@ -234769,10 +234769,7 @@
     "brend": "Funko",
     "vendorCode": "14722-MM-196",
     "images": [
-      "/images/products/kidis_17355/3.jpg",
-      "/images/products/kidis_17355/4.jpg",
-      "/images/products/kidis_17355/5.jpg",
-      "/images/products/kidis_17355/0.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/14722-mm-196_748222.jpg",
@@ -234840,7 +234837,7 @@
     "brend": "Funko",
     "vendorCode": "20146",
     "images": [
-      "/images/products/kidis_72543/0.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/20146_703258.jpg",
@@ -234904,9 +234901,7 @@
     "brend": "Funko",
     "vendorCode": "30608",
     "images": [
-      "/images/products/kidis_96116/1.jpg",
-      "/images/products/kidis_96116/3.jpg",
-      "/images/products/kidis_96116/2.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/30608_748338.jpg",
@@ -234972,9 +234967,6 @@
     "brend": "Funko",
     "vendorCode": "32715",
     "images": [
-      "/images/products/kidis_97669/0.jpg",
-      "/images/products/kidis_97669/1.jpg",
-      "/images/products/kidis_97669/2.jpg",
       "/images/products/kidis_97669/3.jpg"
     ],
     "originalImages": [
@@ -235041,12 +235033,12 @@
     "brend": "Funko",
     "vendorCode": "35510",
     "images": [
-      "/images/products/kidis_96274/0.jpg",
       "/images/products/kidis_96274/1.jpg",
       "/images/products/kidis_96274/2.jpg",
       "/images/products/kidis_96274/3.jpg",
       "/images/products/kidis_96274/4.jpg",
-      "/images/products/kidis_96274/5.jpg"
+      "/images/products/kidis_96274/5.jpg",
+      "/images/products/kidis_96274/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/35510_690061.jpg",
@@ -235315,8 +235307,8 @@
     "images": [
       "/images/products/kidis_102714/0.jpg",
       "/images/products/kidis_102714/1.jpg",
-      "/images/products/kidis_102714/2.jpg",
       "/images/products/kidis_102714/3.jpg",
+      "/images/products/kidis_102714/2.jpg",
       "/images/products/kidis_102714/4.jpg",
       "/images/products/kidis_102714/5.jpg"
     ],
@@ -235388,8 +235380,8 @@
     "images": [
       "/images/products/kidis_17549/0.jpg",
       "/images/products/kidis_17549/1.jpg",
-      "/images/products/kidis_17549/2.jpg",
       "/images/products/kidis_17549/3.jpg",
+      "/images/products/kidis_17549/2.jpg",
       "/images/products/kidis_17549/4.jpg",
       "/images/products/kidis_17549/5.jpg",
       "/images/products/kidis_17549/6.jpg",
@@ -235747,10 +235739,14 @@
       "/images/products/kidis_72557/1.jpg",
       "/images/products/kidis_72557/2.jpg",
       "/images/products/kidis_72557/3.jpg",
+      "/images/products/kidis_72557/4.jpg",
+      "/images/products/kidis_72557/5.jpg",
+      "/images/products/kidis_72557/6.jpg",
       "/images/products/kidis_72557/7.jpg",
-      "/images/products/kidis_72557/10.jpg",
+      "/images/products/kidis_72557/8.jpg",
       "/images/products/kidis_72557/9.jpg",
-      "/images/products/kidis_72557/8.jpg"
+      "/images/products/kidis_72557/10.jpg",
+      "/images/products/kidis_72557/11.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/46627_707680.jpg",
@@ -236102,6 +236098,7 @@
     "brend": "Funko",
     "vendorCode": "48740",
     "images": [
+      "/images/products/kidis_17421/0.jpg",
       "/images/products/kidis_17421/1.jpg"
     ],
     "originalImages": [
@@ -236241,7 +236238,9 @@
       "/images/products/kidis_79114/5.jpg",
       "/images/products/kidis_79114/6.jpg",
       "/images/products/kidis_79114/0.jpg",
-      "/images/products/kidis_79114/1.jpg"
+      "/images/products/kidis_79114/1.jpg",
+      "/images/products/kidis_79114/2.jpg",
+      "/images/products/kidis_79114/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/49013_692836.jpg",
@@ -247795,7 +247794,7 @@
     "brend": "Geomecha",
     "vendorCode": "324008",
     "images": [
-      "/images/products/kidis_30924/0.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/324008_181886.jpg"
@@ -247858,9 +247857,7 @@
     "brend": "Gigo",
     "vendorCode": "1006",
     "images": [
-      "/images/products/kidis_338/0.jpg",
-      "/images/products/kidis_338/2.jpg",
-      "/images/products/kidis_338/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1006_03_22603.jpg",
@@ -247927,9 +247924,7 @@
     "brend": "Gigo",
     "vendorCode": "1017CR",
     "images": [
-      "/images/products/kidis_11978/2.jpg",
-      "/images/products/kidis_11978/0.jpg",
-      "/images/products/kidis_11978/3.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1017cr_03_23248.jpg",
@@ -247995,7 +247990,7 @@
     "brend": "Gigo",
     "vendorCode": "1026",
     "images": [
-      "/images/products/kidis_341/0.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1026_3823.jpeg",
@@ -248059,14 +248054,7 @@
     "brend": "Gigo",
     "vendorCode": "1027R",
     "images": [
-      "/images/products/kidis_11979/1.jpg",
-      "/images/products/kidis_11979/2.jpg",
-      "/images/products/kidis_11979/6.jpg",
-      "/images/products/kidis_11979/5.jpg",
-      "/images/products/kidis_11979/3.jpg",
-      "/images/products/kidis_11979/7.jpg",
-      "/images/products/kidis_11979/4.jpg",
-      "/images/products/kidis_11979/8.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1027r_26760.jpg",
@@ -248137,9 +248125,7 @@
     "brend": "Gigo",
     "vendorCode": "1028-250R",
     "images": [
-      "/images/products/kidis_13371/0.jpg",
-      "/images/products/kidis_13371/1.jpg",
-      "/images/products/kidis_13371/2.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1028-250r_29563.jpg",
@@ -248206,7 +248192,7 @@
     "brend": "Gigo",
     "vendorCode": "1039",
     "images": [
-      "/images/products/kidis_2325/2.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1039_15693.jpg",
@@ -248271,10 +248257,7 @@
     "brend": "Gigo",
     "vendorCode": "1054R",
     "images": [
-      "/images/products/kidis_11981/0.jpg",
-      "/images/products/kidis_11981/1.jpg",
-      "/images/products/kidis_11981/2.jpg",
-      "/images/products/kidis_11981/3.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1054r_02_23239.jpeg",
@@ -248340,11 +248323,7 @@
     "brend": "Gigo",
     "vendorCode": "1062",
     "images": [
-      "/images/products/kidis_1105/0.jpg",
-      "/images/products/kidis_1105/1.jpg",
-      "/images/products/kidis_1105/2.jpg",
-      "/images/products/kidis_1105/3.jpg",
-      "/images/products/kidis_1105/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1062_04_9732.jpeg",
@@ -248411,8 +248390,7 @@
     "brend": "Gigo",
     "vendorCode": "1161",
     "images": [
-      "/images/products/kidis_1101/0.jpg",
-      "/images/products/kidis_1101/1.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1161_9739.jpeg",
@@ -248476,9 +248454,7 @@
     "brend": "Gigo",
     "vendorCode": "1162",
     "images": [
-      "/images/products/kidis_1102/0.jpg",
-      "/images/products/kidis_1102/1.jpg",
-      "/images/products/kidis_1102/2.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1162_9741.jpeg",
@@ -248543,8 +248519,7 @@
     "brend": "Gigo",
     "vendorCode": "1188",
     "images": [
-      "/images/products/kidis_1106/0.jpg",
-      "/images/products/kidis_1106/1.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1188_9750.jpeg",
@@ -248610,9 +248585,7 @@
     "brend": "Gigo",
     "vendorCode": "1193R",
     "images": [
-      "/images/products/kidis_354/2.jpg",
-      "/images/products/kidis_354/3.jpg",
-      "/images/products/kidis_354/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1193r_02_3897.jpeg",
@@ -248680,17 +248653,7 @@
     "brend": "Gigo",
     "vendorCode": "1231",
     "images": [
-      "/images/products/kidis_1093/2.jpg",
-      "/images/products/kidis_1093/3.jpg",
-      "/images/products/kidis_1093/4.jpg",
-      "/images/products/kidis_1093/5.jpg",
-      "/images/products/kidis_1093/7.jpg",
-      "/images/products/kidis_1093/8.jpg",
-      "/images/products/kidis_1093/9.jpg",
-      "/images/products/kidis_1093/6.jpg",
-      "/images/products/kidis_1093/10.jpg",
-      "/images/products/kidis_1093/11.jpg",
-      "/images/products/kidis_1093/12.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1231_9758.jpeg",
@@ -248765,17 +248728,7 @@
     "brend": "Gigo",
     "vendorCode": "1231R",
     "images": [
-      "/images/products/kidis_2510/0.jpg",
-      "/images/products/kidis_2510/1.jpg",
-      "/images/products/kidis_2510/2.jpg",
-      "/images/products/kidis_2510/3.jpg",
-      "/images/products/kidis_2510/4.jpg",
-      "/images/products/kidis_2510/5.jpg",
-      "/images/products/kidis_2510/6.jpg",
-      "/images/products/kidis_2510/7.jpg",
-      "/images/products/kidis_2510/8.jpg",
-      "/images/products/kidis_2510/9.jpg",
-      "/images/products/kidis_2510/10.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1231r_01_15928.jpeg",
@@ -248848,11 +248801,7 @@
     "brend": "Gigo",
     "vendorCode": "1232",
     "images": [
-      "/images/products/kidis_1094/0.jpg",
-      "/images/products/kidis_1094/1.jpg",
-      "/images/products/kidis_1094/2.jpg",
-      "/images/products/kidis_1094/3.jpg",
-      "/images/products/kidis_1094/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1232_9764.jpeg",
@@ -248920,9 +248869,7 @@
     "brend": "Gigo",
     "vendorCode": "1233",
     "images": [
-      "/images/products/kidis_1095/3.jpg",
-      "/images/products/kidis_1095/4.jpg",
-      "/images/products/kidis_1095/5.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1233_9770.jpeg",
@@ -248990,11 +248937,7 @@
     "brend": "Gigo",
     "vendorCode": "1236R",
     "images": [
-      "/images/products/kidis_13000/0.jpg",
-      "/images/products/kidis_13000/1.jpg",
-      "/images/products/kidis_13000/2.jpg",
-      "/images/products/kidis_13000/3.jpg",
-      "/images/products/kidis_13000/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1236r_04_29584.jpg",
@@ -249061,10 +249004,7 @@
     "brend": "Gigo",
     "vendorCode": "1238",
     "images": [
-      "/images/products/kidis_683/0.jpg",
-      "/images/products/kidis_683/1.jpg",
-      "/images/products/kidis_683/4.jpg",
-      "/images/products/kidis_683/3.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1238_9796.jpeg",
@@ -249131,11 +249071,7 @@
     "brend": "Gigo",
     "vendorCode": "1240",
     "images": [
-      "/images/products/kidis_685/0.jpg",
-      "/images/products/kidis_685/1.jpg",
-      "/images/products/kidis_685/2.jpg",
-      "/images/products/kidis_685/3.jpg",
-      "/images/products/kidis_685/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1240_9806.jpeg",
@@ -249202,7 +249138,7 @@
     "brend": "Gigo",
     "vendorCode": "1241R",
     "images": [
-      "/images/products/kidis_11958/0.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1241r_01_22939.jpeg"
@@ -249265,11 +249201,7 @@
     "brend": "Gigo",
     "vendorCode": "1242",
     "images": [
-      "/images/products/kidis_687/0.jpg",
-      "/images/products/kidis_687/1.jpg",
-      "/images/products/kidis_687/2.jpg",
-      "/images/products/kidis_687/3.jpg",
-      "/images/products/kidis_687/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1242_9816.jpeg",
@@ -249336,8 +249268,7 @@
     "brend": "Gigo",
     "vendorCode": "1243",
     "images": [
-      "/images/products/kidis_688/0.jpg",
-      "/images/products/kidis_688/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1243_9821.jpeg",
@@ -249404,10 +249335,7 @@
     "brend": "Gigo",
     "vendorCode": "1244R",
     "images": [
-      "/images/products/kidis_689/0.jpg",
-      "/images/products/kidis_689/2.jpg",
-      "/images/products/kidis_689/3.jpg",
-      "/images/products/kidis_689/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1244r_9826.jpeg",
@@ -249474,10 +249402,7 @@
     "brend": "Gigo",
     "vendorCode": "1245",
     "images": [
-      "/images/products/kidis_690/0.jpg",
-      "/images/products/kidis_690/2.jpg",
-      "/images/products/kidis_690/3.jpg",
-      "/images/products/kidis_690/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1245_9831.jpeg",
@@ -249544,11 +249469,7 @@
     "brend": "Gigo",
     "vendorCode": "1250",
     "images": [
-      "/images/products/kidis_1096/0.jpg",
-      "/images/products/kidis_1096/1.jpg",
-      "/images/products/kidis_1096/2.jpg",
-      "/images/products/kidis_1096/3.jpg",
-      "/images/products/kidis_1096/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1250_9847.jpeg",
@@ -249615,11 +249536,7 @@
     "brend": "Gigo",
     "vendorCode": "1251",
     "images": [
-      "/images/products/kidis_1097/0.jpg",
-      "/images/products/kidis_1097/1.jpg",
-      "/images/products/kidis_1097/2.jpg",
-      "/images/products/kidis_1097/3.jpg",
-      "/images/products/kidis_1097/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1251_11595.jpg",
@@ -249686,11 +249603,7 @@
     "brend": "Gigo",
     "vendorCode": "1252",
     "images": [
-      "/images/products/kidis_1098/0.jpg",
-      "/images/products/kidis_1098/1.jpg",
-      "/images/products/kidis_1098/2.jpg",
-      "/images/products/kidis_1098/3.jpg",
-      "/images/products/kidis_1098/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1252_11606.jpg",
@@ -249757,11 +249670,7 @@
     "brend": "Gigo",
     "vendorCode": "1253R",
     "images": [
-      "/images/products/kidis_1099/0.jpg",
-      "/images/products/kidis_1099/1.jpg",
-      "/images/products/kidis_1099/2.jpg",
-      "/images/products/kidis_1099/3.jpg",
-      "/images/products/kidis_1099/4.jpg"
+      "/no-image.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1253r_11611.jpg",
@@ -249828,16 +249737,8 @@
     "brend": "Gigo",
     "vendorCode": "1269",
     "images": [
-      "/images/products/kidis_2323/0.jpg",
-      "/images/products/kidis_2323/1.jpg",
-      "/images/products/kidis_2323/2.jpg",
-      "/images/products/kidis_2323/3.jpg",
-      "/images/products/kidis_2323/4.jpg",
-      "/images/products/kidis_2323/5.jpg",
-      "/images/products/kidis_2323/6.jpg",
-      "/images/products/kidis_2323/7.jpg",
-      "/images/products/kidis_2323/8.jpg",
       "/images/products/kidis_2323/9.jpg",
+      "/images/products/kidis_2323/8.jpg",
       "/images/products/kidis_2323/10.jpg",
       "/images/products/kidis_2323/11.jpg",
       "/images/products/kidis_2323/12.jpg",
@@ -249846,6 +249747,8 @@
       "/images/products/kidis_2323/15.jpg",
       "/images/products/kidis_2323/16.jpg",
       "/images/products/kidis_2323/17.jpg",
+      "/images/products/kidis_2323/6.jpg",
+      "/images/products/kidis_2323/7.jpg",
       "/images/products/kidis_2323/18.jpg",
       "/images/products/kidis_2323/19.jpg",
       "/images/products/kidis_2323/20.jpg"
@@ -250121,9 +250024,12 @@
       "/images/products/kidis_1361/1.jpg",
       "/images/products/kidis_1361/2.jpg",
       "/images/products/kidis_1361/3.jpg",
-      "/images/products/kidis_1361/4.jpg",
       "/images/products/kidis_1361/5.jpg",
-      "/images/products/kidis_1361/6.jpg"
+      "/images/products/kidis_1361/6.jpg",
+      "/images/products/kidis_1361/4.jpg",
+      "/images/products/kidis_1361/7.jpg",
+      "/images/products/kidis_1361/9.jpg",
+      "/images/products/kidis_1361/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/1403_7644.jpg",
@@ -250195,13 +250101,14 @@
     "brend": "Gigo",
     "vendorCode": "1404",
     "images": [
+      "/images/products/kidis_1362/0.jpg",
       "/images/products/kidis_1362/1.jpg",
       "/images/products/kidis_1362/2.jpg",
       "/images/products/kidis_1362/3.jpg",
       "/images/products/kidis_1362/4.jpg",
       "/images/products/kidis_1362/5.jpg",
-      "/images/products/kidis_1362/7.jpg",
       "/images/products/kidis_1362/6.jpg",
+      "/images/products/kidis_1362/7.jpg",
       "/images/products/kidis_1362/8.jpg",
       "/images/products/kidis_1362/9.jpg"
     ],
@@ -250690,7 +250597,8 @@
     "vendorCode": "7403",
     "images": [
       "/images/products/kidis_1911/0.jpg",
-      "/images/products/kidis_1911/1.jpg"
+      "/images/products/kidis_1911/1.jpg",
+      "/images/products/kidis_1911/2.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/7403_7625.jpg",
@@ -250755,11 +250663,14 @@
     "brend": "Gigo",
     "vendorCode": "7442",
     "images": [
+      "/images/products/kidis_1973/0.jpg",
+      "/images/products/kidis_1973/1.jpg",
+      "/images/products/kidis_1973/2.jpg",
       "/images/products/kidis_1973/3.jpg",
-      "/images/products/kidis_1973/6.jpg",
       "/images/products/kidis_1973/4.jpg",
-      "/images/products/kidis_1973/7.jpg",
-      "/images/products/kidis_1973/5.jpg"
+      "/images/products/kidis_1973/5.jpg",
+      "/images/products/kidis_1973/6.jpg",
+      "/images/products/kidis_1973/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/7442_8170.jpg",
@@ -251032,8 +250943,8 @@
     "images": [
       "/images/products/kidis_84593/0.jpg",
       "/images/products/kidis_84593/1.jpg",
-      "/images/products/kidis_84593/2.jpg",
-      "/images/products/kidis_84593/3.jpg"
+      "/images/products/kidis_84593/3.jpg",
+      "/images/products/kidis_84593/2.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/35204_693202.jpg",
@@ -251102,8 +251013,8 @@
       "/images/products/kidis_84594/0.jpg",
       "/images/products/kidis_84594/1.jpg",
       "/images/products/kidis_84594/2.jpg",
-      "/images/products/kidis_84594/3.jpg",
       "/images/products/kidis_84594/4.jpg",
+      "/images/products/kidis_84594/3.jpg",
       "/images/products/kidis_84594/5.jpg",
       "/images/products/kidis_84594/6.jpg"
     ],
@@ -251249,12 +251160,12 @@
     "images": [
       "/images/products/kidis_107955/0.jpg",
       "/images/products/kidis_107955/1.jpg",
-      "/images/products/kidis_107955/2.jpg",
       "/images/products/kidis_107955/3.jpg",
+      "/images/products/kidis_107955/2.jpg",
       "/images/products/kidis_107955/4.jpg",
       "/images/products/kidis_107955/5.jpg",
-      "/images/products/kidis_107955/6.jpg",
-      "/images/products/kidis_107955/7.jpg"
+      "/images/products/kidis_107955/7.jpg",
+      "/images/products/kidis_107955/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/35210_621316.jpg",
@@ -251401,8 +251312,8 @@
       "/images/products/kidis_84597/1.jpg",
       "/images/products/kidis_84597/2.jpg",
       "/images/products/kidis_84597/3.jpg",
-      "/images/products/kidis_84597/4.jpg",
       "/images/products/kidis_84597/5.jpg",
+      "/images/products/kidis_84597/4.jpg",
       "/images/products/kidis_84597/6.jpg"
     ],
     "originalImages": [
@@ -251474,8 +251385,8 @@
     "images": [
       "/images/products/kidis_84598/0.jpg",
       "/images/products/kidis_84598/1.jpg",
-      "/images/products/kidis_84598/2.jpg",
       "/images/products/kidis_84598/3.jpg",
+      "/images/products/kidis_84598/2.jpg",
       "/images/products/kidis_84598/4.jpg",
       "/images/products/kidis_84598/5.jpg",
       "/images/products/kidis_84598/6.jpg"
@@ -251549,15 +251460,15 @@
     "images": [
       "/images/products/kidis_96248/0.jpg",
       "/images/products/kidis_96248/1.jpg",
-      "/images/products/kidis_96248/2.jpg",
       "/images/products/kidis_96248/3.jpg",
+      "/images/products/kidis_96248/2.jpg",
       "/images/products/kidis_96248/4.jpg",
       "/images/products/kidis_96248/5.jpg",
-      "/images/products/kidis_96248/6.jpg",
       "/images/products/kidis_96248/7.jpg",
+      "/images/products/kidis_96248/6.jpg",
       "/images/products/kidis_96248/8.jpg",
-      "/images/products/kidis_96248/9.jpg",
       "/images/products/kidis_96248/10.jpg",
+      "/images/products/kidis_96248/9.jpg",
       "/images/products/kidis_96248/11.jpg",
       "/images/products/kidis_96248/12.jpg",
       "/images/products/kidis_96248/13.jpg"
@@ -251639,8 +251550,8 @@
       "/images/products/kidis_96249/0.jpg",
       "/images/products/kidis_96249/1.jpg",
       "/images/products/kidis_96249/2.jpg",
-      "/images/products/kidis_96249/3.jpg",
-      "/images/products/kidis_96249/4.jpg"
+      "/images/products/kidis_96249/4.jpg",
+      "/images/products/kidis_96249/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/35553_447770.jpg",
@@ -251708,7 +251619,8 @@
     "vendorCode": "35584",
     "images": [
       "/images/products/kidis_159820/0.jpg",
-      "/images/products/kidis_159820/1.jpg"
+      "/images/products/kidis_159820/1.jpg",
+      "/images/products/kidis_159820/2.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/35584_664207.jpg",
@@ -251773,10 +251685,11 @@
     "brend": "Godzilla vs. Kong",
     "vendorCode": "35585",
     "images": [
+      "/images/products/kidis_159821/0.jpg",
       "/images/products/kidis_159821/1.jpg",
-      "/images/products/kidis_159821/4.jpg",
-      "/images/products/kidis_159821/3.jpg",
       "/images/products/kidis_159821/2.jpg",
+      "/images/products/kidis_159821/3.jpg",
+      "/images/products/kidis_159821/4.jpg",
       "/images/products/kidis_159821/5.jpg"
     ],
     "originalImages": [
@@ -252251,8 +252164,8 @@
     "brend": "GraviTrax",
     "vendorCode": "27499",
     "images": [
-      "/images/products/kidis_96186/0.jpg",
-      "/images/products/kidis_96186/1.jpg"
+      "/images/products/kidis_96186/1.jpg",
+      "/images/products/kidis_96186/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/27499_445775.jpeg",
@@ -252316,9 +252229,9 @@
     "brend": "GraviTrax",
     "vendorCode": "27607",
     "images": [
-      "/images/products/kidis_23274/0.jpg",
       "/images/products/kidis_23274/1.jpg",
-      "/images/products/kidis_23274/2.jpg"
+      "/images/products/kidis_23274/2.jpg",
+      "/images/products/kidis_23274/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/27607_57961.jpg",
@@ -253032,9 +252945,9 @@
     "brend": "Guidecraft",
     "vendorCode": "G3015",
     "images": [
-      "/images/products/kidis_2242/0.jpg",
       "/images/products/kidis_2242/1.jpg",
       "/images/products/kidis_2242/2.jpg",
+      "/images/products/kidis_2242/0.jpg",
       "/images/products/kidis_2242/3.jpg",
       "/images/products/kidis_2242/4.jpg"
     ],
@@ -253103,7 +253016,17 @@
     "brend": "Guidecraft",
     "vendorCode": "G3016",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2243/0.jpg",
+      "/images/products/kidis_2243/1.jpg",
+      "/images/products/kidis_2243/3.jpg",
+      "/images/products/kidis_2243/2.jpg",
+      "/images/products/kidis_2243/4.jpg",
+      "/images/products/kidis_2243/6.jpg",
+      "/images/products/kidis_2243/5.jpg",
+      "/images/products/kidis_2243/7.jpg",
+      "/images/products/kidis_2243/8.jpg",
+      "/images/products/kidis_2243/9.jpg",
+      "/images/products/kidis_2243/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g3016_20803.jpg",
@@ -253176,9 +253099,9 @@
     "brend": "Guidecraft",
     "vendorCode": "G3017",
     "images": [
-      "/images/products/kidis_2244/0.jpg",
       "/images/products/kidis_2244/1.jpg",
       "/images/products/kidis_2244/2.jpg",
+      "/images/products/kidis_2244/0.jpg",
       "/images/products/kidis_2244/3.jpg",
       "/images/products/kidis_2244/4.jpg",
       "/images/products/kidis_2244/5.jpg"
@@ -253251,8 +253174,8 @@
     "images": [
       "/images/products/kidis_2245/0.jpg",
       "/images/products/kidis_2245/1.jpg",
-      "/images/products/kidis_2245/2.jpg",
       "/images/products/kidis_2245/3.jpg",
+      "/images/products/kidis_2245/2.jpg",
       "/images/products/kidis_2245/4.jpg"
     ],
     "originalImages": [
@@ -253320,7 +253243,11 @@
     "brend": "Guidecraft",
     "vendorCode": "G3083",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2247/1.jpg",
+      "/images/products/kidis_2247/0.jpg",
+      "/images/products/kidis_2247/2.jpg",
+      "/images/products/kidis_2247/3.jpg",
+      "/images/products/kidis_2247/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g3083_20825.jpg",
@@ -253387,7 +253314,17 @@
     "brend": "Guidecraft",
     "vendorCode": "G3084",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2248/0.jpg",
+      "/images/products/kidis_2248/1.jpg",
+      "/images/products/kidis_2248/2.jpg",
+      "/images/products/kidis_2248/5.jpg",
+      "/images/products/kidis_2248/3.jpg",
+      "/images/products/kidis_2248/4.jpg",
+      "/images/products/kidis_2248/6.jpg",
+      "/images/products/kidis_2248/7.jpg",
+      "/images/products/kidis_2248/8.jpg",
+      "/images/products/kidis_2248/9.jpg",
+      "/images/products/kidis_2248/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g3084_13987.jpg",
@@ -253460,7 +253397,20 @@
     "brend": "Guidecraft",
     "vendorCode": "G3085",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2249/1.jpg",
+      "/images/products/kidis_2249/0.jpg",
+      "/images/products/kidis_2249/2.jpg",
+      "/images/products/kidis_2249/4.jpg",
+      "/images/products/kidis_2249/3.jpg",
+      "/images/products/kidis_2249/5.jpg",
+      "/images/products/kidis_2249/7.jpg",
+      "/images/products/kidis_2249/6.jpg",
+      "/images/products/kidis_2249/8.jpg",
+      "/images/products/kidis_2249/9.jpg",
+      "/images/products/kidis_2249/10.jpg",
+      "/images/products/kidis_2249/12.jpg",
+      "/images/products/kidis_2249/11.jpg",
+      "/images/products/kidis_2249/13.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g3085_13998.jpg",
@@ -253536,7 +253486,20 @@
     "brend": "Guidecraft",
     "vendorCode": "G3086",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2250/2.jpg",
+      "/images/products/kidis_2250/0.jpg",
+      "/images/products/kidis_2250/1.jpg",
+      "/images/products/kidis_2250/3.jpg",
+      "/images/products/kidis_2250/4.jpg",
+      "/images/products/kidis_2250/6.jpg",
+      "/images/products/kidis_2250/5.jpg",
+      "/images/products/kidis_2250/7.jpg",
+      "/images/products/kidis_2250/9.jpg",
+      "/images/products/kidis_2250/8.jpg",
+      "/images/products/kidis_2250/10.jpg",
+      "/images/products/kidis_2250/11.jpg",
+      "/images/products/kidis_2250/12.jpg",
+      "/images/products/kidis_2250/13.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g3086_14012.jpg",
@@ -253612,7 +253575,16 @@
     "brend": "Guidecraft",
     "vendorCode": "G3087",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2251/0.jpg",
+      "/images/products/kidis_2251/1.jpg",
+      "/images/products/kidis_2251/2.jpg",
+      "/images/products/kidis_2251/3.jpg",
+      "/images/products/kidis_2251/4.jpg",
+      "/images/products/kidis_2251/5.jpg",
+      "/images/products/kidis_2251/7.jpg",
+      "/images/products/kidis_2251/8.jpg",
+      "/images/products/kidis_2251/9.jpg",
+      "/images/products/kidis_2251/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g3087_14026.jpg",
@@ -253684,7 +253656,11 @@
     "brend": "Guidecraft",
     "vendorCode": "G5058",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2167/1.jpg",
+      "/images/products/kidis_2167/0.jpg",
+      "/images/products/kidis_2167/2.jpg",
+      "/images/products/kidis_2167/3.jpg",
+      "/images/products/kidis_2167/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g5058_14052.jpg",
@@ -253751,7 +253727,11 @@
     "brend": "Guidecraft",
     "vendorCode": "G5066",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2252/0.jpg",
+      "/images/products/kidis_2252/1.jpg",
+      "/images/products/kidis_2252/2.jpg",
+      "/images/products/kidis_2252/3.jpg",
+      "/images/products/kidis_2252/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g5066_01_14064.jpg",
@@ -253818,7 +253798,10 @@
     "brend": "Guidecraft",
     "vendorCode": "G5085",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2174/0.jpg",
+      "/images/products/kidis_2174/1.jpg",
+      "/images/products/kidis_2174/2.jpg",
+      "/images/products/kidis_2174/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g5085_14095.jpg",
@@ -253884,7 +253867,12 @@
     "brend": "Guidecraft",
     "vendorCode": "G5092",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2177/0.jpg",
+      "/images/products/kidis_2177/1.jpg",
+      "/images/products/kidis_2177/2.jpg",
+      "/images/products/kidis_2177/3.jpg",
+      "/images/products/kidis_2177/4.jpg",
+      "/images/products/kidis_2177/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g5092_14114.jpg",
@@ -253952,7 +253940,18 @@
     "brend": "Guidecraft",
     "vendorCode": "G6716",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2258/0.jpg",
+      "/images/products/kidis_2258/1.jpg",
+      "/images/products/kidis_2258/2.jpg",
+      "/images/products/kidis_2258/3.jpg",
+      "/images/products/kidis_2258/4.jpg",
+      "/images/products/kidis_2258/6.jpg",
+      "/images/products/kidis_2258/5.jpg",
+      "/images/products/kidis_2258/7.jpg",
+      "/images/products/kidis_2258/8.jpg",
+      "/images/products/kidis_2258/9.jpg",
+      "/images/products/kidis_2258/11.jpg",
+      "/images/products/kidis_2258/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6716_14159.jpg",
@@ -254026,7 +254025,15 @@
     "brend": "Guidecraft",
     "vendorCode": "G6717",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2259/0.jpg",
+      "/images/products/kidis_2259/1.jpg",
+      "/images/products/kidis_2259/2.jpg",
+      "/images/products/kidis_2259/3.jpg",
+      "/images/products/kidis_2259/4.jpg",
+      "/images/products/kidis_2259/5.jpg",
+      "/images/products/kidis_2259/6.jpg",
+      "/images/products/kidis_2259/8.jpg",
+      "/images/products/kidis_2259/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6717_14171.jpg",
@@ -254097,7 +254104,14 @@
     "brend": "Guidecraft",
     "vendorCode": "G6718",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2260/0.jpg",
+      "/images/products/kidis_2260/1.jpg",
+      "/images/products/kidis_2260/3.jpg",
+      "/images/products/kidis_2260/4.jpg",
+      "/images/products/kidis_2260/2.jpg",
+      "/images/products/kidis_2260/5.jpg",
+      "/images/products/kidis_2260/6.jpg",
+      "/images/products/kidis_2260/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6718_14180.jpg",
@@ -254167,7 +254181,12 @@
     "brend": "Guidecraft",
     "vendorCode": "G6719",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2261/0.jpg",
+      "/images/products/kidis_2261/2.jpg",
+      "/images/products/kidis_2261/1.jpg",
+      "/images/products/kidis_2261/3.jpg",
+      "/images/products/kidis_2261/5.jpg",
+      "/images/products/kidis_2261/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6719_14188.jpg",
@@ -254235,7 +254254,12 @@
     "brend": "Guidecraft",
     "vendorCode": "G6731",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2179/0.jpg",
+      "/images/products/kidis_2179/2.jpg",
+      "/images/products/kidis_2179/1.jpg",
+      "/images/products/kidis_2179/3.jpg",
+      "/images/products/kidis_2179/4.jpg",
+      "/images/products/kidis_2179/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6731_14194.jpg",
@@ -254303,7 +254327,12 @@
     "brend": "Guidecraft",
     "vendorCode": "G6732",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2180/0.jpg",
+      "/images/products/kidis_2180/1.jpg",
+      "/images/products/kidis_2180/2.jpg",
+      "/images/products/kidis_2180/3.jpg",
+      "/images/products/kidis_2180/4.jpg",
+      "/images/products/kidis_2180/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6732_14200.jpg",
@@ -254371,7 +254400,14 @@
     "brend": "Guidecraft",
     "vendorCode": "G6733",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2181/0.jpg",
+      "/images/products/kidis_2181/1.jpg",
+      "/images/products/kidis_2181/3.jpg",
+      "/images/products/kidis_2181/4.jpg",
+      "/images/products/kidis_2181/2.jpg",
+      "/images/products/kidis_2181/5.jpg",
+      "/images/products/kidis_2181/6.jpg",
+      "/images/products/kidis_2181/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6733_20831.jpg",
@@ -254441,7 +254477,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G6734",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2182/0.jpg",
+      "/images/products/kidis_2182/2.jpg",
+      "/images/products/kidis_2182/1.jpg",
+      "/images/products/kidis_2182/4.jpg",
+      "/images/products/kidis_2182/3.jpg",
+      "/images/products/kidis_2182/6.jpg",
+      "/images/products/kidis_2182/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6734_06_14213.jpg",
@@ -254510,7 +254552,15 @@
     "brend": "Guidecraft",
     "vendorCode": "G6735",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2183/0.jpg",
+      "/images/products/kidis_2183/1.jpg",
+      "/images/products/kidis_2183/2.jpg",
+      "/images/products/kidis_2183/3.jpg",
+      "/images/products/kidis_2183/4.jpg",
+      "/images/products/kidis_2183/5.jpg",
+      "/images/products/kidis_2183/6.jpg",
+      "/images/products/kidis_2183/7.jpg",
+      "/images/products/kidis_2183/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6735_08_14219.jpg",
@@ -254581,7 +254631,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G6736",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2184/0.jpg",
+      "/images/products/kidis_2184/1.jpg",
+      "/images/products/kidis_2184/2.jpg",
+      "/images/products/kidis_2184/3.jpg",
+      "/images/products/kidis_2184/4.jpg",
+      "/images/products/kidis_2184/5.jpg",
+      "/images/products/kidis_2184/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6736_14228.jpg",
@@ -254650,7 +254706,16 @@
     "brend": "Guidecraft",
     "vendorCode": "G6737",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2185/0.jpg",
+      "/images/products/kidis_2185/1.jpg",
+      "/images/products/kidis_2185/2.jpg",
+      "/images/products/kidis_2185/3.jpg",
+      "/images/products/kidis_2185/4.jpg",
+      "/images/products/kidis_2185/5.jpg",
+      "/images/products/kidis_2185/6.jpg",
+      "/images/products/kidis_2185/7.jpg",
+      "/images/products/kidis_2185/8.jpg",
+      "/images/products/kidis_2185/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6737_01_14235.jpg",
@@ -254722,7 +254787,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G6738",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2186/0.jpg",
+      "/images/products/kidis_2186/1.jpg",
+      "/images/products/kidis_2186/2.jpg",
+      "/images/products/kidis_2186/3.jpg",
+      "/images/products/kidis_2186/4.jpg",
+      "/images/products/kidis_2186/6.jpg",
+      "/images/products/kidis_2186/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6738_01_14243.jpg",
@@ -254791,7 +254862,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G6739",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2187/0.jpg",
+      "/images/products/kidis_2187/1.jpg",
+      "/images/products/kidis_2187/2.jpg",
+      "/images/products/kidis_2187/3.jpg",
+      "/images/products/kidis_2187/4.jpg",
+      "/images/products/kidis_2187/5.jpg",
+      "/images/products/kidis_2187/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6739_14248.jpg",
@@ -254860,7 +254937,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G6740",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2188/0.jpg",
+      "/images/products/kidis_2188/1.jpg",
+      "/images/products/kidis_2188/2.jpg",
+      "/images/products/kidis_2188/3.jpg",
+      "/images/products/kidis_2188/4.jpg",
+      "/images/products/kidis_2188/5.jpg",
+      "/images/products/kidis_2188/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6740_01_14256.jpg",
@@ -255998,7 +256081,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G6903",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2203/0.jpg",
+      "/images/products/kidis_2203/2.jpg",
+      "/images/products/kidis_2203/3.jpg",
+      "/images/products/kidis_2203/4.jpg",
+      "/images/products/kidis_2203/5.jpg",
+      "/images/products/kidis_2203/6.jpg",
+      "/images/products/kidis_2203/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g6903_14404.jpg",
@@ -256067,7 +256156,10 @@
     "brend": "Guidecraft",
     "vendorCode": "G7530",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2265/0.jpg",
+      "/images/products/kidis_2265/1.jpg",
+      "/images/products/kidis_2265/2.jpg",
+      "/images/products/kidis_2265/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g7530_14411.jpg",
@@ -256133,7 +256225,10 @@
     "brend": "Guidecraft",
     "vendorCode": "G7532",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2267/0.jpg",
+      "/images/products/kidis_2267/1.jpg",
+      "/images/products/kidis_2267/2.jpg",
+      "/images/products/kidis_2267/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g7532_02_14419.jpg",
@@ -256199,7 +256294,10 @@
     "brend": "Guidecraft",
     "vendorCode": "G7533",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2268/0.jpg",
+      "/images/products/kidis_2268/1.jpg",
+      "/images/products/kidis_2268/2.jpg",
+      "/images/products/kidis_2268/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g7533_14423.jpg",
@@ -256265,7 +256363,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G8304",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2277/0.jpg",
+      "/images/products/kidis_2277/1.jpg",
+      "/images/products/kidis_2277/2.jpg",
+      "/images/products/kidis_2277/3.jpg",
+      "/images/products/kidis_2277/4.jpg",
+      "/images/products/kidis_2277/5.jpg",
+      "/images/products/kidis_2277/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8304_14471.jpg",
@@ -256334,7 +256438,12 @@
     "brend": "Guidecraft",
     "vendorCode": "G8305",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2278/0.jpg",
+      "/images/products/kidis_2278/1.jpg",
+      "/images/products/kidis_2278/2.jpg",
+      "/images/products/kidis_2278/3.jpg",
+      "/images/products/kidis_2278/4.jpg",
+      "/images/products/kidis_2278/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8305_14478.jpg",
@@ -256402,7 +256511,10 @@
     "brend": "Guidecraft",
     "vendorCode": "G8307",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1295/0.jpg",
+      "/images/products/kidis_1295/1.jpg",
+      "/images/products/kidis_1295/2.jpg",
+      "/images/products/kidis_1295/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8307_20851.jpg",
@@ -256468,7 +256580,17 @@
     "brend": "Guidecraft",
     "vendorCode": "G8312",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2206/0.jpg",
+      "/images/products/kidis_2206/1.jpg",
+      "/images/products/kidis_2206/2.jpg",
+      "/images/products/kidis_2206/3.jpg",
+      "/images/products/kidis_2206/4.jpg",
+      "/images/products/kidis_2206/5.jpg",
+      "/images/products/kidis_2206/6.jpg",
+      "/images/products/kidis_2206/7.jpg",
+      "/images/products/kidis_2206/8.jpg",
+      "/images/products/kidis_2206/9.jpg",
+      "/images/products/kidis_2206/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8312_14491.jpg",
@@ -256541,7 +256663,17 @@
     "brend": "Guidecraft",
     "vendorCode": "G8313",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1297/0.jpg",
+      "/images/products/kidis_1297/1.jpg",
+      "/images/products/kidis_1297/2.jpg",
+      "/images/products/kidis_1297/3.jpg",
+      "/images/products/kidis_1297/4.jpg",
+      "/images/products/kidis_1297/5.jpg",
+      "/images/products/kidis_1297/6.jpg",
+      "/images/products/kidis_1297/7.jpg",
+      "/images/products/kidis_1297/8.jpg",
+      "/images/products/kidis_1297/9.jpg",
+      "/images/products/kidis_1297/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8313_20866.jpg",
@@ -256614,7 +256746,16 @@
     "brend": "Guidecraft",
     "vendorCode": "G8315",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1298/0.jpg",
+      "/images/products/kidis_1298/1.jpg",
+      "/images/products/kidis_1298/2.jpg",
+      "/images/products/kidis_1298/3.jpg",
+      "/images/products/kidis_1298/4.jpg",
+      "/images/products/kidis_1298/5.jpg",
+      "/images/products/kidis_1298/6.jpg",
+      "/images/products/kidis_1298/7.jpg",
+      "/images/products/kidis_1298/8.jpg",
+      "/images/products/kidis_1298/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8315_20877.jpg",
@@ -256686,7 +256827,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G8316",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2208/0.jpg",
+      "/images/products/kidis_2208/1.jpg",
+      "/images/products/kidis_2208/2.jpg",
+      "/images/products/kidis_2208/3.jpg",
+      "/images/products/kidis_2208/4.jpg",
+      "/images/products/kidis_2208/6.jpg",
+      "/images/products/kidis_2208/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8316_14512.jpg",
@@ -256755,7 +256902,14 @@
     "brend": "Guidecraft",
     "vendorCode": "G8317",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1299/0.jpg",
+      "/images/products/kidis_1299/1.jpg",
+      "/images/products/kidis_1299/2.jpg",
+      "/images/products/kidis_1299/3.jpg",
+      "/images/products/kidis_1299/4.jpg",
+      "/images/products/kidis_1299/5.jpg",
+      "/images/products/kidis_1299/6.jpg",
+      "/images/products/kidis_1299/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8317_20883.jpg",
@@ -256825,7 +256979,16 @@
     "brend": "Guidecraft",
     "vendorCode": "G8319",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1300/0.jpg",
+      "/images/products/kidis_1300/1.jpg",
+      "/images/products/kidis_1300/2.jpg",
+      "/images/products/kidis_1300/4.jpg",
+      "/images/products/kidis_1300/3.jpg",
+      "/images/products/kidis_1300/5.jpg",
+      "/images/products/kidis_1300/6.jpg",
+      "/images/products/kidis_1300/7.jpg",
+      "/images/products/kidis_1300/8.jpg",
+      "/images/products/kidis_1300/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8319_20891.jpg",
@@ -256897,7 +257060,14 @@
     "brend": "Guidecraft",
     "vendorCode": "G8320",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2210/0.jpg",
+      "/images/products/kidis_2210/1.jpg",
+      "/images/products/kidis_2210/2.jpg",
+      "/images/products/kidis_2210/3.jpg",
+      "/images/products/kidis_2210/4.jpg",
+      "/images/products/kidis_2210/5.jpg",
+      "/images/products/kidis_2210/7.jpg",
+      "/images/products/kidis_2210/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8320_14526.jpg",
@@ -256967,7 +257137,15 @@
     "brend": "Guidecraft",
     "vendorCode": "G8322",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2211/0.jpg",
+      "/images/products/kidis_2211/1.jpg",
+      "/images/products/kidis_2211/2.jpg",
+      "/images/products/kidis_2211/3.jpg",
+      "/images/products/kidis_2211/4.jpg",
+      "/images/products/kidis_2211/5.jpg",
+      "/images/products/kidis_2211/6.jpg",
+      "/images/products/kidis_2211/8.jpg",
+      "/images/products/kidis_2211/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8322_14534.jpg",
@@ -257038,7 +257216,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G8325",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2213/0.jpg",
+      "/images/products/kidis_2213/1.jpg",
+      "/images/products/kidis_2213/2.jpg",
+      "/images/products/kidis_2213/4.jpg",
+      "/images/products/kidis_2213/5.jpg",
+      "/images/products/kidis_2213/3.jpg",
+      "/images/products/kidis_2213/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g8325_14553.jpg",
@@ -257107,12 +257291,17 @@
     "brend": "Guidecraft",
     "vendorCode": "G9199",
     "images": [
-      "/images/products/kidis_1277/8.jpg",
       "/images/products/kidis_1277/0.jpg",
       "/images/products/kidis_1277/2.jpg",
-      "/images/products/kidis_1277/4.jpg",
       "/images/products/kidis_1277/3.jpg",
-      "/images/products/kidis_1277/5.jpg"
+      "/images/products/kidis_1277/4.jpg",
+      "/images/products/kidis_1277/5.jpg",
+      "/images/products/kidis_1277/8.jpg",
+      "/images/products/kidis_1277/1.jpg",
+      "/images/products/kidis_1277/6.jpg",
+      "/images/products/kidis_1277/7.jpg",
+      "/images/products/kidis_1277/9.jpg",
+      "/images/products/kidis_1277/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9199_20912.jpg",
@@ -257185,7 +257374,16 @@
     "brend": "Guidecraft",
     "vendorCode": "G9200",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1278/0.jpg",
+      "/images/products/kidis_1278/1.jpg",
+      "/images/products/kidis_1278/2.jpg",
+      "/images/products/kidis_1278/3.jpg",
+      "/images/products/kidis_1278/4.jpg",
+      "/images/products/kidis_1278/5.jpg",
+      "/images/products/kidis_1278/6.jpg",
+      "/images/products/kidis_1278/7.jpg",
+      "/images/products/kidis_1278/8.jpg",
+      "/images/products/kidis_1278/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9200_20922.jpg",
@@ -257257,7 +257455,19 @@
     "brend": "Guidecraft",
     "vendorCode": "G9420",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1280/0.jpg",
+      "/images/products/kidis_1280/1.jpg",
+      "/images/products/kidis_1280/2.jpg",
+      "/images/products/kidis_1280/3.jpg",
+      "/images/products/kidis_1280/4.jpg",
+      "/images/products/kidis_1280/5.jpg",
+      "/images/products/kidis_1280/6.jpg",
+      "/images/products/kidis_1280/7.jpg",
+      "/images/products/kidis_1280/8.jpg",
+      "/images/products/kidis_1280/9.jpg",
+      "/images/products/kidis_1280/10.jpg",
+      "/images/products/kidis_1280/11.jpg",
+      "/images/products/kidis_1280/12.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9420_20959.jpg",
@@ -257332,7 +257542,21 @@
     "brend": "Guidecraft",
     "vendorCode": "G9421",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1281/0.jpg",
+      "/images/products/kidis_1281/1.jpg",
+      "/images/products/kidis_1281/2.jpg",
+      "/images/products/kidis_1281/3.jpg",
+      "/images/products/kidis_1281/4.jpg",
+      "/images/products/kidis_1281/5.jpg",
+      "/images/products/kidis_1281/6.jpg",
+      "/images/products/kidis_1281/7.jpg",
+      "/images/products/kidis_1281/8.jpg",
+      "/images/products/kidis_1281/9.jpg",
+      "/images/products/kidis_1281/10.jpg",
+      "/images/products/kidis_1281/11.jpg",
+      "/images/products/kidis_1281/12.jpg",
+      "/images/products/kidis_1281/13.jpg",
+      "/images/products/kidis_1281/14.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9421_20972.jpg",
@@ -257409,7 +257633,17 @@
     "brend": "Guidecraft",
     "vendorCode": "G9430",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1284/0.jpg",
+      "/images/products/kidis_1284/1.jpg",
+      "/images/products/kidis_1284/2.jpg",
+      "/images/products/kidis_1284/3.jpg",
+      "/images/products/kidis_1284/4.jpg",
+      "/images/products/kidis_1284/5.jpg",
+      "/images/products/kidis_1284/6.jpg",
+      "/images/products/kidis_1284/7.jpg",
+      "/images/products/kidis_1284/8.jpg",
+      "/images/products/kidis_1284/9.jpg",
+      "/images/products/kidis_1284/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9430_21018.jpg",
@@ -257482,7 +257716,12 @@
     "brend": "Guidecraft",
     "vendorCode": "G9431",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1285/0.jpg",
+      "/images/products/kidis_1285/1.jpg",
+      "/images/products/kidis_1285/2.jpg",
+      "/images/products/kidis_1285/3.jpg",
+      "/images/products/kidis_1285/4.jpg",
+      "/images/products/kidis_1285/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9431_21029.jpg",
@@ -257550,7 +257789,16 @@
     "brend": "Guidecraft",
     "vendorCode": "G9432",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1286/0.jpg",
+      "/images/products/kidis_1286/1.jpg",
+      "/images/products/kidis_1286/2.jpg",
+      "/images/products/kidis_1286/3.jpg",
+      "/images/products/kidis_1286/4.jpg",
+      "/images/products/kidis_1286/5.jpg",
+      "/images/products/kidis_1286/6.jpg",
+      "/images/products/kidis_1286/7.jpg",
+      "/images/products/kidis_1286/9.jpg",
+      "/images/products/kidis_1286/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9432_21035.jpg",
@@ -257622,7 +257870,15 @@
     "brend": "Guidecraft",
     "vendorCode": "G9470",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1288/1.jpg",
+      "/images/products/kidis_1288/0.jpg",
+      "/images/products/kidis_1288/2.jpg",
+      "/images/products/kidis_1288/3.jpg",
+      "/images/products/kidis_1288/4.jpg",
+      "/images/products/kidis_1288/5.jpg",
+      "/images/products/kidis_1288/6.jpg",
+      "/images/products/kidis_1288/7.jpg",
+      "/images/products/kidis_1288/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9470_21065.jpg",
@@ -257693,7 +257949,16 @@
     "brend": "Guidecraft",
     "vendorCode": "G9472",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1289/0.jpg",
+      "/images/products/kidis_1289/1.jpg",
+      "/images/products/kidis_1289/2.jpg",
+      "/images/products/kidis_1289/3.jpg",
+      "/images/products/kidis_1289/4.jpg",
+      "/images/products/kidis_1289/5.jpg",
+      "/images/products/kidis_1289/7.jpg",
+      "/images/products/kidis_1289/6.jpg",
+      "/images/products/kidis_1289/8.jpg",
+      "/images/products/kidis_1289/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9472_21073.jpg",
@@ -257765,7 +258030,8 @@
     "brend": "Guidecraft",
     "vendorCode": "G9480",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1291/0.jpg",
+      "/images/products/kidis_1291/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9480_21080.jpg",
@@ -257829,7 +258095,8 @@
     "brend": "Guidecraft",
     "vendorCode": "G9481",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1292/0.jpg",
+      "/images/products/kidis_1292/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9481_21082.jpg",
@@ -257893,7 +258160,8 @@
     "brend": "Guidecraft",
     "vendorCode": "G9482",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1293/0.jpg",
+      "/images/products/kidis_1293/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9482_21084.jpg",
@@ -257957,7 +258225,17 @@
     "brend": "Guidecraft",
     "vendorCode": "G9600",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1302/0.jpg",
+      "/images/products/kidis_1302/1.jpg",
+      "/images/products/kidis_1302/2.jpg",
+      "/images/products/kidis_1302/3.jpg",
+      "/images/products/kidis_1302/5.jpg",
+      "/images/products/kidis_1302/6.jpg",
+      "/images/products/kidis_1302/4.jpg",
+      "/images/products/kidis_1302/7.jpg",
+      "/images/products/kidis_1302/8.jpg",
+      "/images/products/kidis_1302/9.jpg",
+      "/images/products/kidis_1302/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9600_21086.jpg",
@@ -258030,7 +258308,16 @@
     "brend": "Guidecraft",
     "vendorCode": "G9604",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1305/0.jpg",
+      "/images/products/kidis_1305/1.jpg",
+      "/images/products/kidis_1305/2.jpg",
+      "/images/products/kidis_1305/3.jpg",
+      "/images/products/kidis_1305/4.jpg",
+      "/images/products/kidis_1305/5.jpg",
+      "/images/products/kidis_1305/6.jpg",
+      "/images/products/kidis_1305/7.jpg",
+      "/images/products/kidis_1305/8.jpg",
+      "/images/products/kidis_1305/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9604_21118.jpg",
@@ -258102,7 +258389,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G9607",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1307/1.jpg",
+      "/images/products/kidis_1307/0.jpg",
+      "/images/products/kidis_1307/2.jpg",
+      "/images/products/kidis_1307/3.jpg",
+      "/images/products/kidis_1307/4.jpg",
+      "/images/products/kidis_1307/5.jpg",
+      "/images/products/kidis_1307/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9607_21139.jpg",
@@ -258171,7 +258464,14 @@
     "brend": "Guidecraft",
     "vendorCode": "G9608",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1308/0.jpg",
+      "/images/products/kidis_1308/1.jpg",
+      "/images/products/kidis_1308/2.jpg",
+      "/images/products/kidis_1308/3.jpg",
+      "/images/products/kidis_1308/4.jpg",
+      "/images/products/kidis_1308/5.jpg",
+      "/images/products/kidis_1308/6.jpg",
+      "/images/products/kidis_1308/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9608_21146.jpg",
@@ -258241,7 +258541,13 @@
     "brend": "Guidecraft",
     "vendorCode": "G9611",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_1310/0.jpg",
+      "/images/products/kidis_1310/1.jpg",
+      "/images/products/kidis_1310/2.jpg",
+      "/images/products/kidis_1310/3.jpg",
+      "/images/products/kidis_1310/4.jpg",
+      "/images/products/kidis_1310/5.jpg",
+      "/images/products/kidis_1310/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9611_21161.jpg",
@@ -258310,7 +258616,21 @@
     "brend": "Guidecraft",
     "vendorCode": "G9640",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2224/0.jpg",
+      "/images/products/kidis_2224/1.jpg",
+      "/images/products/kidis_2224/2.jpg",
+      "/images/products/kidis_2224/3.jpg",
+      "/images/products/kidis_2224/4.jpg",
+      "/images/products/kidis_2224/5.jpg",
+      "/images/products/kidis_2224/6.jpg",
+      "/images/products/kidis_2224/7.jpg",
+      "/images/products/kidis_2224/8.jpg",
+      "/images/products/kidis_2224/9.jpg",
+      "/images/products/kidis_2224/10.jpg",
+      "/images/products/kidis_2224/11.jpg",
+      "/images/products/kidis_2224/12.jpg",
+      "/images/products/kidis_2224/13.jpg",
+      "/images/products/kidis_2224/14.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/g9640_14669.jpg",
@@ -258387,7 +258707,12 @@
     "brend": "Guidecraft",
     "vendorCode": "Z1523",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_2285/0.jpg",
+      "/images/products/kidis_2285/1.jpg",
+      "/images/products/kidis_2285/2.jpg",
+      "/images/products/kidis_2285/3.jpg",
+      "/images/products/kidis_2285/4.jpg",
+      "/images/products/kidis_2285/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/z1523_14729.jpg",
@@ -258455,7 +258780,7 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "40515",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_85282/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/40515_263562.jpeg"
@@ -258518,7 +258843,7 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65023",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_98810/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65023_540969.jpg"
@@ -258581,7 +258906,7 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65054",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_98811/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65054_540970.jpg"
@@ -258644,7 +258969,7 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65061",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_98812/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65061_540971.jpg"
@@ -258707,7 +259032,7 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65078",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_98813/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65078_540972.jpg"
@@ -258770,7 +259095,7 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65085",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_98814/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65085_540973.jpg"
@@ -258833,7 +259158,7 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65092",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_98815/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65092_540974.jpg"
@@ -258896,7 +259221,8 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65283",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_85283/0.jpg",
+      "/images/products/kidis_85283/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65283_263563.jpeg",
@@ -258960,7 +259286,7 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65306",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_85280/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65306_263561.jpeg"
@@ -259023,7 +259349,14 @@
     "brend": "Hamilton by Yoop",
     "vendorCode": "65474",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_98808/0.jpg",
+      "/images/products/kidis_98808/2.jpg",
+      "/images/products/kidis_98808/1.jpg",
+      "/images/products/kidis_98808/3.jpg",
+      "/images/products/kidis_98808/4.jpg",
+      "/images/products/kidis_98808/5.jpg",
+      "/images/products/kidis_98808/6.jpg",
+      "/images/products/kidis_98808/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/65474_540956.jpg",
@@ -259093,7 +259426,16 @@
     "brend": "Hape",
     "vendorCode": "E0015",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12040/0.jpg",
+      "/images/products/kidis_12040/1.jpg",
+      "/images/products/kidis_12040/2.jpg",
+      "/images/products/kidis_12040/3.jpg",
+      "/images/products/kidis_12040/4.jpg",
+      "/images/products/kidis_12040/6.jpg",
+      "/images/products/kidis_12040/5.jpg",
+      "/images/products/kidis_12040/7.jpg",
+      "/images/products/kidis_12040/8.jpg",
+      "/images/products/kidis_12040/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0015_27025.jpg",
@@ -259165,7 +259507,17 @@
     "brend": "Hape",
     "vendorCode": "E0016",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_79176/0.jpg",
+      "/images/products/kidis_79176/1.jpg",
+      "/images/products/kidis_79176/2.jpg",
+      "/images/products/kidis_79176/3.jpg",
+      "/images/products/kidis_79176/4.jpg",
+      "/images/products/kidis_79176/5.jpg",
+      "/images/products/kidis_79176/6.jpg",
+      "/images/products/kidis_79176/7.jpg",
+      "/images/products/kidis_79176/8.jpg",
+      "/images/products/kidis_79176/9.jpg",
+      "/images/products/kidis_79176/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0016_01_244668.jpg",
@@ -259238,7 +259590,11 @@
     "brend": "Hape",
     "vendorCode": "E0017",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12042/0.jpg",
+      "/images/products/kidis_12042/1.jpg",
+      "/images/products/kidis_12042/2.jpg",
+      "/images/products/kidis_12042/3.jpg",
+      "/images/products/kidis_12042/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0017_27032.jpg",
@@ -259305,7 +259661,15 @@
     "brend": "Hape",
     "vendorCode": "E0018",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12043/0.jpg",
+      "/images/products/kidis_12043/1.jpg",
+      "/images/products/kidis_12043/2.jpg",
+      "/images/products/kidis_12043/3.jpg",
+      "/images/products/kidis_12043/4.jpg",
+      "/images/products/kidis_12043/5.jpg",
+      "/images/products/kidis_12043/6.jpg",
+      "/images/products/kidis_12043/7.jpg",
+      "/images/products/kidis_12043/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0018_27064.jpg",
@@ -259376,7 +259740,16 @@
     "brend": "Hape",
     "vendorCode": "E0020",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12045/0.jpg",
+      "/images/products/kidis_12045/1.jpg",
+      "/images/products/kidis_12045/2.jpg",
+      "/images/products/kidis_12045/4.jpg",
+      "/images/products/kidis_12045/5.jpg",
+      "/images/products/kidis_12045/3.jpg",
+      "/images/products/kidis_12045/6.jpg",
+      "/images/products/kidis_12045/7.jpg",
+      "/images/products/kidis_12045/8.jpg",
+      "/images/products/kidis_12045/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0020_27068.jpg",
@@ -259448,7 +259821,14 @@
     "brend": "Hape",
     "vendorCode": "E0022",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12047/0.jpg",
+      "/images/products/kidis_12047/1.jpg",
+      "/images/products/kidis_12047/2.jpg",
+      "/images/products/kidis_12047/3.jpg",
+      "/images/products/kidis_12047/4.jpg",
+      "/images/products/kidis_12047/5.jpg",
+      "/images/products/kidis_12047/6.jpg",
+      "/images/products/kidis_12047/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0022_27085.jpg",
@@ -259518,7 +259898,19 @@
     "brend": "Hape",
     "vendorCode": "E0023",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12048/0.jpg",
+      "/images/products/kidis_12048/1.jpg",
+      "/images/products/kidis_12048/2.jpg",
+      "/images/products/kidis_12048/4.jpg",
+      "/images/products/kidis_12048/3.jpg",
+      "/images/products/kidis_12048/6.jpg",
+      "/images/products/kidis_12048/5.jpg",
+      "/images/products/kidis_12048/7.jpg",
+      "/images/products/kidis_12048/9.jpg",
+      "/images/products/kidis_12048/8.jpg",
+      "/images/products/kidis_12048/10.jpg",
+      "/images/products/kidis_12048/11.jpg",
+      "/images/products/kidis_12048/12.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0023_27094.jpg",
@@ -259593,7 +259985,14 @@
     "brend": "Hape",
     "vendorCode": "E0025",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12050/0.jpg",
+      "/images/products/kidis_12050/1.jpg",
+      "/images/products/kidis_12050/2.jpg",
+      "/images/products/kidis_12050/3.jpg",
+      "/images/products/kidis_12050/4.jpg",
+      "/images/products/kidis_12050/5.jpg",
+      "/images/products/kidis_12050/6.jpg",
+      "/images/products/kidis_12050/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0025_27106.jpg",
@@ -259663,7 +260062,14 @@
     "brend": "Hape",
     "vendorCode": "E0026",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_79177/0.jpg",
+      "/images/products/kidis_79177/1.jpg",
+      "/images/products/kidis_79177/2.jpg",
+      "/images/products/kidis_79177/3.jpg",
+      "/images/products/kidis_79177/4.jpg",
+      "/images/products/kidis_79177/5.jpg",
+      "/images/products/kidis_79177/6.jpg",
+      "/images/products/kidis_79177/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0026_01_244679.jpg",
@@ -259733,7 +260139,16 @@
     "brend": "Hape",
     "vendorCode": "E0027",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12052/0.jpg",
+      "/images/products/kidis_12052/1.jpg",
+      "/images/products/kidis_12052/2.jpg",
+      "/images/products/kidis_12052/3.jpg",
+      "/images/products/kidis_12052/4.jpg",
+      "/images/products/kidis_12052/5.jpg",
+      "/images/products/kidis_12052/6.jpg",
+      "/images/products/kidis_12052/7.jpg",
+      "/images/products/kidis_12052/8.jpg",
+      "/images/products/kidis_12052/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0027_27112.jpg",
@@ -259805,7 +260220,16 @@
     "brend": "Hape",
     "vendorCode": "E0044",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12055/0.jpg",
+      "/images/products/kidis_12055/1.jpg",
+      "/images/products/kidis_12055/2.jpg",
+      "/images/products/kidis_12055/3.jpg",
+      "/images/products/kidis_12055/4.jpg",
+      "/images/products/kidis_12055/5.jpg",
+      "/images/products/kidis_12055/6.jpg",
+      "/images/products/kidis_12055/7.jpg",
+      "/images/products/kidis_12055/9.jpg",
+      "/images/products/kidis_12055/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0044_09_27119.jpg",
@@ -259877,7 +260301,14 @@
     "brend": "Hape",
     "vendorCode": "E0050",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12059/0.jpg",
+      "/images/products/kidis_12059/1.jpg",
+      "/images/products/kidis_12059/2.jpg",
+      "/images/products/kidis_12059/3.jpg",
+      "/images/products/kidis_12059/4.jpg",
+      "/images/products/kidis_12059/5.jpg",
+      "/images/products/kidis_12059/6.jpg",
+      "/images/products/kidis_12059/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0050_27115.jpg",
@@ -259947,7 +260378,12 @@
     "brend": "Hape",
     "vendorCode": "E0051",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12060/0.jpg",
+      "/images/products/kidis_12060/1.jpg",
+      "/images/products/kidis_12060/2.jpg",
+      "/images/products/kidis_12060/3.jpg",
+      "/images/products/kidis_12060/4.jpg",
+      "/images/products/kidis_12060/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0051_27118.jpg",
@@ -260015,7 +260451,11 @@
     "brend": "Hape",
     "vendorCode": "E0073",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_85052/0.jpg",
+      "/images/products/kidis_85052/1.jpg",
+      "/images/products/kidis_85052/3.jpg",
+      "/images/products/kidis_85052/4.jpg",
+      "/images/products/kidis_85052/2.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0073_01_525664.jpg",
@@ -260082,7 +260522,11 @@
     "brend": "Hape",
     "vendorCode": "E0074",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_85053/0.jpg",
+      "/images/products/kidis_85053/2.jpg",
+      "/images/products/kidis_85053/1.jpg",
+      "/images/products/kidis_85053/3.jpg",
+      "/images/products/kidis_85053/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0074_01_525669.jpg",
@@ -260149,7 +260593,13 @@
     "brend": "Hape",
     "vendorCode": "E0102",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12065/0.jpg",
+      "/images/products/kidis_12065/1.jpg",
+      "/images/products/kidis_12065/2.jpg",
+      "/images/products/kidis_12065/3.jpg",
+      "/images/products/kidis_12065/4.jpg",
+      "/images/products/kidis_12065/5.jpg",
+      "/images/products/kidis_12065/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0102_27129.jpg",
@@ -260218,7 +260668,17 @@
     "brend": "Hape",
     "vendorCode": "E0104",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_14962/0.jpg",
+      "/images/products/kidis_14962/1.jpg",
+      "/images/products/kidis_14962/2.jpg",
+      "/images/products/kidis_14962/3.jpg",
+      "/images/products/kidis_14962/4.jpg",
+      "/images/products/kidis_14962/6.jpg",
+      "/images/products/kidis_14962/5.jpg",
+      "/images/products/kidis_14962/7.jpg",
+      "/images/products/kidis_14962/8.jpg",
+      "/images/products/kidis_14962/9.jpg",
+      "/images/products/kidis_14962/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0104_32554.jpg",
@@ -260291,7 +260751,17 @@
     "brend": "Hape",
     "vendorCode": "E0105",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_14963/0.jpg",
+      "/images/products/kidis_14963/1.jpg",
+      "/images/products/kidis_14963/3.jpg",
+      "/images/products/kidis_14963/4.jpg",
+      "/images/products/kidis_14963/2.jpg",
+      "/images/products/kidis_14963/7.jpg",
+      "/images/products/kidis_14963/6.jpg",
+      "/images/products/kidis_14963/5.jpg",
+      "/images/products/kidis_14963/8.jpg",
+      "/images/products/kidis_14963/9.jpg",
+      "/images/products/kidis_14963/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0105_32561.jpg",
@@ -260364,7 +260834,13 @@
     "brend": "Hape",
     "vendorCode": "E0108",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28357/0.jpg",
+      "/images/products/kidis_28357/1.jpg",
+      "/images/products/kidis_28357/2.jpg",
+      "/images/products/kidis_28357/3.jpg",
+      "/images/products/kidis_28357/5.jpg",
+      "/images/products/kidis_28357/6.jpg",
+      "/images/products/kidis_28357/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0108_06_79103.jpg",
@@ -260433,7 +260909,14 @@
     "brend": "Hape",
     "vendorCode": "E0113",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28358/1.jpg",
+      "/images/products/kidis_28358/0.jpg",
+      "/images/products/kidis_28358/2.jpg",
+      "/images/products/kidis_28358/3.jpg",
+      "/images/products/kidis_28358/4.jpg",
+      "/images/products/kidis_28358/5.jpg",
+      "/images/products/kidis_28358/6.jpg",
+      "/images/products/kidis_28358/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0113_79110.jpg",
@@ -260503,7 +260986,16 @@
     "brend": "Hape",
     "vendorCode": "E0114",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28359/0.jpg",
+      "/images/products/kidis_28359/1.jpg",
+      "/images/products/kidis_28359/2.jpg",
+      "/images/products/kidis_28359/3.jpg",
+      "/images/products/kidis_28359/4.jpg",
+      "/images/products/kidis_28359/5.jpg",
+      "/images/products/kidis_28359/7.jpg",
+      "/images/products/kidis_28359/6.jpg",
+      "/images/products/kidis_28359/9.jpg",
+      "/images/products/kidis_28359/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0114_01_79118.jpg",
@@ -260575,7 +261067,14 @@
     "brend": "Hape",
     "vendorCode": "E0115",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28360/0.jpg",
+      "/images/products/kidis_28360/1.jpg",
+      "/images/products/kidis_28360/2.jpg",
+      "/images/products/kidis_28360/3.jpg",
+      "/images/products/kidis_28360/4.jpg",
+      "/images/products/kidis_28360/5.jpg",
+      "/images/products/kidis_28360/6.jpg",
+      "/images/products/kidis_28360/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0115_79128.jpg",
@@ -260645,7 +261144,13 @@
     "brend": "Hape",
     "vendorCode": "E0120A",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_85058/0.jpg",
+      "/images/products/kidis_85058/1.jpg",
+      "/images/products/kidis_85058/2.jpg",
+      "/images/products/kidis_85058/3.jpg",
+      "/images/products/kidis_85058/5.jpg",
+      "/images/products/kidis_85058/4.jpg",
+      "/images/products/kidis_85058/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0120a_379271.jpg",
@@ -260714,7 +261219,15 @@
     "brend": "Hape",
     "vendorCode": "E0202",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12067/7.jpg",
+      "/images/products/kidis_12067/8.jpg",
+      "/images/products/kidis_12067/0.jpg",
+      "/images/products/kidis_12067/1.jpg",
+      "/images/products/kidis_12067/2.jpg",
+      "/images/products/kidis_12067/3.jpg",
+      "/images/products/kidis_12067/4.jpg",
+      "/images/products/kidis_12067/5.jpg",
+      "/images/products/kidis_12067/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0202_27132.jpg",
@@ -261164,7 +261677,19 @@
     "brend": "Hape",
     "vendorCode": "E0215",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12078/0.jpg",
+      "/images/products/kidis_12078/1.jpg",
+      "/images/products/kidis_12078/2.jpg",
+      "/images/products/kidis_12078/3.jpg",
+      "/images/products/kidis_12078/4.jpg",
+      "/images/products/kidis_12078/5.jpg",
+      "/images/products/kidis_12078/6.jpg",
+      "/images/products/kidis_12078/7.jpg",
+      "/images/products/kidis_12078/8.jpg",
+      "/images/products/kidis_12078/9.jpg",
+      "/images/products/kidis_12078/10.jpg",
+      "/images/products/kidis_12078/11.jpg",
+      "/images/products/kidis_12078/12.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0215_27155.jpg",
@@ -261239,7 +261764,10 @@
     "brend": "Hape",
     "vendorCode": "E0218",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_13532/0.jpg",
+      "/images/products/kidis_13532/1.jpg",
+      "/images/products/kidis_13532/2.jpg",
+      "/images/products/kidis_13532/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0218_36884.jpg",
@@ -261781,7 +262309,7 @@
     "brend": "Hape",
     "vendorCode": "E0331",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12091/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0331_27167.jpg",
@@ -261849,7 +262377,15 @@
     "brend": "Hape",
     "vendorCode": "E0332",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12092/0.jpg",
+      "/images/products/kidis_12092/1.jpg",
+      "/images/products/kidis_12092/2.jpg",
+      "/images/products/kidis_12092/3.jpg",
+      "/images/products/kidis_12092/4.jpg",
+      "/images/products/kidis_12092/5.jpg",
+      "/images/products/kidis_12092/6.jpg",
+      "/images/products/kidis_12092/7.jpg",
+      "/images/products/kidis_12092/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0332_27170.jpg",
@@ -261920,7 +262456,14 @@
     "brend": "Hape",
     "vendorCode": "E0333",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_79167/0.jpg",
+      "/images/products/kidis_79167/1.jpg",
+      "/images/products/kidis_79167/2.jpg",
+      "/images/products/kidis_79167/3.jpg",
+      "/images/products/kidis_79167/4.jpg",
+      "/images/products/kidis_79167/5.jpg",
+      "/images/products/kidis_79167/6.jpg",
+      "/images/products/kidis_79167/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0333_01_244581.jpg",
@@ -261990,7 +262533,14 @@
     "brend": "Hape",
     "vendorCode": "E0334",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12094/0.jpg",
+      "/images/products/kidis_12094/1.jpg",
+      "/images/products/kidis_12094/2.jpg",
+      "/images/products/kidis_12094/3.jpg",
+      "/images/products/kidis_12094/4.jpg",
+      "/images/products/kidis_12094/5.jpg",
+      "/images/products/kidis_12094/6.jpg",
+      "/images/products/kidis_12094/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0334_27175.jpg",
@@ -262060,7 +262610,17 @@
     "brend": "Hape",
     "vendorCode": "E0335",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12095/0.jpg",
+      "/images/products/kidis_12095/1.jpg",
+      "/images/products/kidis_12095/2.jpg",
+      "/images/products/kidis_12095/3.jpg",
+      "/images/products/kidis_12095/4.jpg",
+      "/images/products/kidis_12095/5.jpg",
+      "/images/products/kidis_12095/6.jpg",
+      "/images/products/kidis_12095/7.jpg",
+      "/images/products/kidis_12095/8.jpg",
+      "/images/products/kidis_12095/9.jpg",
+      "/images/products/kidis_12095/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0335_27176.jpg",
@@ -262133,7 +262693,16 @@
     "brend": "Hape",
     "vendorCode": "E0336",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12096/0.jpg",
+      "/images/products/kidis_12096/1.jpg",
+      "/images/products/kidis_12096/2.jpg",
+      "/images/products/kidis_12096/3.jpg",
+      "/images/products/kidis_12096/4.jpg",
+      "/images/products/kidis_12096/5.jpg",
+      "/images/products/kidis_12096/6.jpg",
+      "/images/products/kidis_12096/7.jpg",
+      "/images/products/kidis_12096/8.jpg",
+      "/images/products/kidis_12096/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0336_27182.jpg",
@@ -262205,7 +262774,15 @@
     "brend": "Hape",
     "vendorCode": "E0339",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12099/0.jpg",
+      "/images/products/kidis_12099/1.jpg",
+      "/images/products/kidis_12099/2.jpg",
+      "/images/products/kidis_12099/3.jpg",
+      "/images/products/kidis_12099/4.jpg",
+      "/images/products/kidis_12099/5.jpg",
+      "/images/products/kidis_12099/6.jpg",
+      "/images/products/kidis_12099/7.jpg",
+      "/images/products/kidis_12099/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0339_27186.jpg",
@@ -262276,7 +262853,12 @@
     "brend": "Hape",
     "vendorCode": "E0340",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12100/0.jpg",
+      "/images/products/kidis_12100/1.jpg",
+      "/images/products/kidis_12100/2.jpg",
+      "/images/products/kidis_12100/3.jpg",
+      "/images/products/kidis_12100/4.jpg",
+      "/images/products/kidis_12100/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0340_79153.jpg",
@@ -262344,7 +262926,12 @@
     "brend": "Hape",
     "vendorCode": "E0341",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12101/0.jpg",
+      "/images/products/kidis_12101/1.jpg",
+      "/images/products/kidis_12101/2.jpg",
+      "/images/products/kidis_12101/3.jpg",
+      "/images/products/kidis_12101/4.jpg",
+      "/images/products/kidis_12101/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0341_79414.jpg",
@@ -262412,7 +262999,12 @@
     "brend": "Hape",
     "vendorCode": "E0347",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28369/0.jpg",
+      "/images/products/kidis_28369/1.jpg",
+      "/images/products/kidis_28369/2.jpg",
+      "/images/products/kidis_28369/3.jpg",
+      "/images/products/kidis_28369/4.jpg",
+      "/images/products/kidis_28369/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0347_79420.jpg",
@@ -262480,7 +263072,12 @@
     "brend": "Hape",
     "vendorCode": "E0348",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12103/0.jpg",
+      "/images/products/kidis_12103/1.jpg",
+      "/images/products/kidis_12103/2.jpg",
+      "/images/products/kidis_12103/3.jpg",
+      "/images/products/kidis_12103/4.jpg",
+      "/images/products/kidis_12103/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0348_79426.jpg",
@@ -262548,7 +263145,13 @@
     "brend": "Hape",
     "vendorCode": "E0349",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12104/0.jpg",
+      "/images/products/kidis_12104/1.jpg",
+      "/images/products/kidis_12104/2.jpg",
+      "/images/products/kidis_12104/3.jpg",
+      "/images/products/kidis_12104/4.jpg",
+      "/images/products/kidis_12104/5.jpg",
+      "/images/products/kidis_12104/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0349_79432.jpg",
@@ -262617,7 +263220,13 @@
     "brend": "Hape",
     "vendorCode": "E0353",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_79164/0.jpg",
+      "/images/products/kidis_79164/1.jpg",
+      "/images/products/kidis_79164/2.jpg",
+      "/images/products/kidis_79164/3.jpg",
+      "/images/products/kidis_79164/4.jpg",
+      "/images/products/kidis_79164/5.jpg",
+      "/images/products/kidis_79164/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0353_01_244536.jpg",
@@ -262686,7 +263295,10 @@
     "brend": "Hape",
     "vendorCode": "E0360",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12111/0.jpg",
+      "/images/products/kidis_12111/1.jpg",
+      "/images/products/kidis_12111/2.jpg",
+      "/images/products/kidis_12111/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0360_79446.jpg",
@@ -262752,7 +263364,15 @@
     "brend": "Hape",
     "vendorCode": "E0365",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28370/0.jpg",
+      "/images/products/kidis_28370/1.jpg",
+      "/images/products/kidis_28370/2.jpg",
+      "/images/products/kidis_28370/3.jpg",
+      "/images/products/kidis_28370/4.jpg",
+      "/images/products/kidis_28370/5.jpg",
+      "/images/products/kidis_28370/6.jpg",
+      "/images/products/kidis_28370/7.jpg",
+      "/images/products/kidis_28370/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0365_79450.jpg",
@@ -262823,7 +263443,11 @@
     "brend": "Hape",
     "vendorCode": "E0366",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28371/0.jpg",
+      "/images/products/kidis_28371/1.jpg",
+      "/images/products/kidis_28371/2.jpg",
+      "/images/products/kidis_28371/3.jpg",
+      "/images/products/kidis_28371/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0366_79459.jpg",
@@ -262890,7 +263514,12 @@
     "brend": "Hape",
     "vendorCode": "E0383",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28373/0.jpg",
+      "/images/products/kidis_28373/1.jpg",
+      "/images/products/kidis_28373/2.jpg",
+      "/images/products/kidis_28373/3.jpg",
+      "/images/products/kidis_28373/4.jpg",
+      "/images/products/kidis_28373/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0383_79464.jpg",
@@ -262958,7 +263587,14 @@
     "brend": "Hape",
     "vendorCode": "E0387",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_13538/0.jpg",
+      "/images/products/kidis_13538/1.jpg",
+      "/images/products/kidis_13538/2.jpg",
+      "/images/products/kidis_13538/3.jpg",
+      "/images/products/kidis_13538/4.jpg",
+      "/images/products/kidis_13538/5.jpg",
+      "/images/products/kidis_13538/6.jpg",
+      "/images/products/kidis_13538/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0387_36476.jpg",
@@ -263028,7 +263664,13 @@
     "brend": "Hape",
     "vendorCode": "E0387B",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_85068/0.jpg",
+      "/images/products/kidis_85068/1.jpg",
+      "/images/products/kidis_85068/2.jpg",
+      "/images/products/kidis_85068/3.jpg",
+      "/images/products/kidis_85068/4.jpg",
+      "/images/products/kidis_85068/5.jpg",
+      "/images/products/kidis_85068/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0387b_01_265039.jpg",
@@ -263097,7 +263739,12 @@
     "brend": "Hape",
     "vendorCode": "E0406",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12118/0.jpg",
+      "/images/products/kidis_12118/1.jpg",
+      "/images/products/kidis_12118/2.jpg",
+      "/images/products/kidis_12118/3.jpg",
+      "/images/products/kidis_12118/4.jpg",
+      "/images/products/kidis_12118/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0406_79470.jpg",
@@ -263165,7 +263812,14 @@
     "brend": "Hape",
     "vendorCode": "E0407",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12119/0.jpg",
+      "/images/products/kidis_12119/1.jpg",
+      "/images/products/kidis_12119/2.jpg",
+      "/images/products/kidis_12119/3.jpg",
+      "/images/products/kidis_12119/4.jpg",
+      "/images/products/kidis_12119/5.jpg",
+      "/images/products/kidis_12119/6.jpg",
+      "/images/products/kidis_12119/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0407_27187.jpg",
@@ -263235,7 +263889,11 @@
     "brend": "Hape",
     "vendorCode": "E0409",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12120/0.jpg",
+      "/images/products/kidis_12120/1.jpg",
+      "/images/products/kidis_12120/2.jpg",
+      "/images/products/kidis_12120/3.jpg",
+      "/images/products/kidis_12120/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0409_79476.jpg",
@@ -263302,7 +263960,12 @@
     "brend": "Hape",
     "vendorCode": "E0411",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12121/0.jpg",
+      "/images/products/kidis_12121/1.jpg",
+      "/images/products/kidis_12121/2.jpg",
+      "/images/products/kidis_12121/3.jpg",
+      "/images/products/kidis_12121/4.jpg",
+      "/images/products/kidis_12121/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0411_79481.jpg",
@@ -263370,7 +264033,8 @@
     "brend": "Hape",
     "vendorCode": "E0412",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12122/0.jpg",
+      "/images/products/kidis_12122/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0412_79487.jpg",
@@ -263908,7 +264572,8 @@
     "brend": "Hape",
     "vendorCode": "E0451",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12132/4.jpg",
+      "/images/products/kidis_12132/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0451_79521.jpg",
@@ -263976,7 +264641,15 @@
     "brend": "Hape",
     "vendorCode": "E0454",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12134/0.jpg",
+      "/images/products/kidis_12134/1.jpg",
+      "/images/products/kidis_12134/2.jpg",
+      "/images/products/kidis_12134/3.jpg",
+      "/images/products/kidis_12134/4.jpg",
+      "/images/products/kidis_12134/5.jpg",
+      "/images/products/kidis_12134/6.jpg",
+      "/images/products/kidis_12134/7.jpg",
+      "/images/products/kidis_12134/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0454_27196.jpg",
@@ -264047,7 +264720,7 @@
     "brend": "Hape",
     "vendorCode": "E0456",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12135/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0456_27201.jpg",
@@ -264586,7 +265259,17 @@
     "brend": "Hape",
     "vendorCode": "E0511",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12155/3.jpg",
+      "/images/products/kidis_12155/4.jpg",
+      "/images/products/kidis_12155/5.jpg",
+      "/images/products/kidis_12155/6.jpg",
+      "/images/products/kidis_12155/7.jpg",
+      "/images/products/kidis_12155/8.jpg",
+      "/images/products/kidis_12155/9.jpg",
+      "/images/products/kidis_12155/10.jpg",
+      "/images/products/kidis_12155/11.jpg",
+      "/images/products/kidis_12155/12.jpg",
+      "/images/products/kidis_12155/13.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0511_27212.jpg",
@@ -264662,7 +265345,13 @@
     "brend": "Hape",
     "vendorCode": "E0600",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12156/0.jpg",
+      "/images/products/kidis_12156/1.jpg",
+      "/images/products/kidis_12156/2.png",
+      "/images/products/kidis_12156/3.jpg",
+      "/images/products/kidis_12156/4.jpg",
+      "/images/products/kidis_12156/5.jpg",
+      "/images/products/kidis_12156/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0600_27222.jpg",
@@ -264731,7 +265420,12 @@
     "brend": "Hape",
     "vendorCode": "E0601",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12157/0.jpg",
+      "/images/products/kidis_12157/1.png",
+      "/images/products/kidis_12157/2.jpg",
+      "/images/products/kidis_12157/3.jpg",
+      "/images/products/kidis_12157/4.jpg",
+      "/images/products/kidis_12157/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0601_27225.jpg",
@@ -264799,7 +265493,11 @@
     "brend": "Hape",
     "vendorCode": "E0606",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12162/0.jpg",
+      "/images/products/kidis_12162/1.jpg",
+      "/images/products/kidis_12162/2.jpg",
+      "/images/products/kidis_12162/3.jpg",
+      "/images/products/kidis_12162/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0606_79598.jpg",
@@ -264866,7 +265564,14 @@
     "brend": "Hape",
     "vendorCode": "E0607",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12163/0.jpg",
+      "/images/products/kidis_12163/1.jpg",
+      "/images/products/kidis_12163/2.jpg",
+      "/images/products/kidis_12163/3.jpg",
+      "/images/products/kidis_12163/4.jpg",
+      "/images/products/kidis_12163/5.jpg",
+      "/images/products/kidis_12163/6.jpg",
+      "/images/products/kidis_12163/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0607_27244.jpg",
@@ -264936,7 +265641,11 @@
     "brend": "Hape",
     "vendorCode": "E0612",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12167/0.jpg",
+      "/images/products/kidis_12167/1.jpg",
+      "/images/products/kidis_12167/2.jpg",
+      "/images/products/kidis_12167/3.jpg",
+      "/images/products/kidis_12167/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0612_27248.jpg",
@@ -265003,7 +265712,13 @@
     "brend": "Hape",
     "vendorCode": "E0615",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12169/0.jpg",
+      "/images/products/kidis_12169/1.jpg",
+      "/images/products/kidis_12169/2.jpg",
+      "/images/products/kidis_12169/3.jpg",
+      "/images/products/kidis_12169/4.jpg",
+      "/images/products/kidis_12169/5.jpg",
+      "/images/products/kidis_12169/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0615_36504.jpg",
@@ -265072,7 +265787,12 @@
     "brend": "Hape",
     "vendorCode": "E0616",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12170/0.jpg",
+      "/images/products/kidis_12170/1.jpg",
+      "/images/products/kidis_12170/2.jpg",
+      "/images/products/kidis_12170/3.jpg",
+      "/images/products/kidis_12170/4.jpg",
+      "/images/products/kidis_12170/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0616_36511.jpg",
@@ -265140,7 +265860,12 @@
     "brend": "Hape",
     "vendorCode": "E0619",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28381/0.jpg",
+      "/images/products/kidis_28381/1.jpg",
+      "/images/products/kidis_28381/2.jpg",
+      "/images/products/kidis_28381/3.jpg",
+      "/images/products/kidis_28381/4.jpg",
+      "/images/products/kidis_28381/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0619_79603.jpg",
@@ -265208,7 +265933,10 @@
     "brend": "Hape",
     "vendorCode": "E0620",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28382/0.jpg",
+      "/images/products/kidis_28382/1.jpg",
+      "/images/products/kidis_28382/2.jpg",
+      "/images/products/kidis_28382/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0620_79609.jpg",
@@ -265274,7 +266002,13 @@
     "brend": "Hape",
     "vendorCode": "E0621",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_13549/0.jpg",
+      "/images/products/kidis_13549/1.jpg",
+      "/images/products/kidis_13549/2.jpg",
+      "/images/products/kidis_13549/3.jpg",
+      "/images/products/kidis_13549/4.jpg",
+      "/images/products/kidis_13549/5.jpg",
+      "/images/products/kidis_13549/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0621_36517.jpg",
@@ -265343,7 +266077,12 @@
     "brend": "Hape",
     "vendorCode": "E0621B",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_85080/0.jpg",
+      "/images/products/kidis_85080/1.jpg",
+      "/images/products/kidis_85080/2.jpg",
+      "/images/products/kidis_85080/3.jpg",
+      "/images/products/kidis_85080/4.jpg",
+      "/images/products/kidis_85080/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0621b_01_265047.jpg",
@@ -265412,7 +266151,16 @@
     "brend": "Hape",
     "vendorCode": "E0624",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_13551/0.jpg",
+      "/images/products/kidis_13551/1.jpg",
+      "/images/products/kidis_13551/2.jpg",
+      "/images/products/kidis_13551/3.jpg",
+      "/images/products/kidis_13551/4.jpg",
+      "/images/products/kidis_13551/5.jpg",
+      "/images/products/kidis_13551/6.jpg",
+      "/images/products/kidis_13551/7.jpg",
+      "/images/products/kidis_13551/8.jpg",
+      "/images/products/kidis_13551/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0624_36531.jpg",
@@ -265484,7 +266232,16 @@
     "brend": "Hape",
     "vendorCode": "E0625",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_13552/0.jpg",
+      "/images/products/kidis_13552/1.jpg",
+      "/images/products/kidis_13552/2.jpg",
+      "/images/products/kidis_13552/3.jpg",
+      "/images/products/kidis_13552/4.jpg",
+      "/images/products/kidis_13552/5.jpg",
+      "/images/products/kidis_13552/6.jpg",
+      "/images/products/kidis_13552/7.jpg",
+      "/images/products/kidis_13552/8.jpg",
+      "/images/products/kidis_13552/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0625_36541.jpg",
@@ -265556,7 +266313,16 @@
     "brend": "Hape",
     "vendorCode": "E0627",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28383/0.jpg",
+      "/images/products/kidis_28383/1.jpg",
+      "/images/products/kidis_28383/2.jpg",
+      "/images/products/kidis_28383/3.jpg",
+      "/images/products/kidis_28383/4.jpg",
+      "/images/products/kidis_28383/5.jpg",
+      "/images/products/kidis_28383/6.jpg",
+      "/images/products/kidis_28383/7.jpg",
+      "/images/products/kidis_28383/8.jpg",
+      "/images/products/kidis_28383/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0627_79613.jpg",
@@ -265628,7 +266394,13 @@
     "brend": "Hape",
     "vendorCode": "E0628",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28384/0.jpg",
+      "/images/products/kidis_28384/1.jpg",
+      "/images/products/kidis_28384/2.jpg",
+      "/images/products/kidis_28384/3.jpg",
+      "/images/products/kidis_28384/4.jpg",
+      "/images/products/kidis_28384/5.jpg",
+      "/images/products/kidis_28384/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0628_79623.jpg",
@@ -265698,7 +266470,13 @@
     "brend": "Hape",
     "vendorCode": "E0629",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28385/0.jpg",
+      "/images/products/kidis_28385/2.jpg",
+      "/images/products/kidis_28385/3.jpg",
+      "/images/products/kidis_28385/4.jpg",
+      "/images/products/kidis_28385/5.jpg",
+      "/images/products/kidis_28385/6.jpg",
+      "/images/products/kidis_28385/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0629_79631.jpg",
@@ -265768,7 +266546,14 @@
     "brend": "Hape",
     "vendorCode": "E0630",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28386/0.jpg",
+      "/images/products/kidis_28386/1.jpg",
+      "/images/products/kidis_28386/2.jpg",
+      "/images/products/kidis_28386/3.jpg",
+      "/images/products/kidis_28386/4.jpg",
+      "/images/products/kidis_28386/5.jpg",
+      "/images/products/kidis_28386/6.jpg",
+      "/images/products/kidis_28386/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0630_79639.jpg",
@@ -265838,7 +266623,15 @@
     "brend": "Hape",
     "vendorCode": "E0631",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28387/0.jpg",
+      "/images/products/kidis_28387/1.jpg",
+      "/images/products/kidis_28387/2.jpg",
+      "/images/products/kidis_28387/3.jpg",
+      "/images/products/kidis_28387/4.jpg",
+      "/images/products/kidis_28387/5.jpg",
+      "/images/products/kidis_28387/6.jpg",
+      "/images/products/kidis_28387/7.jpg",
+      "/images/products/kidis_28387/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0631_79647.jpg",
@@ -265909,7 +266702,15 @@
     "brend": "Hape",
     "vendorCode": "E0632",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28388/0.jpg",
+      "/images/products/kidis_28388/1.jpg",
+      "/images/products/kidis_28388/2.jpg",
+      "/images/products/kidis_28388/3.jpg",
+      "/images/products/kidis_28388/4.jpg",
+      "/images/products/kidis_28388/5.jpg",
+      "/images/products/kidis_28388/6.jpg",
+      "/images/products/kidis_28388/7.jpg",
+      "/images/products/kidis_28388/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0632_79656.jpg",
@@ -265980,7 +266781,11 @@
     "brend": "Hape",
     "vendorCode": "E0638",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28390/0.jpg",
+      "/images/products/kidis_28390/1.jpg",
+      "/images/products/kidis_28390/2.jpg",
+      "/images/products/kidis_28390/3.jpg",
+      "/images/products/kidis_28390/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e0638_01_530636.jpg",
@@ -266047,7 +266852,9 @@
     "brend": "Hape",
     "vendorCode": "E1009",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12176/0.jpg",
+      "/images/products/kidis_12176/1.jpg",
+      "/images/products/kidis_12176/2.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1009_27585.jpg",
@@ -266112,7 +266919,12 @@
     "brend": "Hape",
     "vendorCode": "E1010",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28391/0.jpg",
+      "/images/products/kidis_28391/2.jpg",
+      "/images/products/kidis_28391/3.jpg",
+      "/images/products/kidis_28391/4.jpg",
+      "/images/products/kidis_28391/6.jpg",
+      "/images/products/kidis_28391/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1010_07_79665.jpg",
@@ -266182,7 +266994,8 @@
     "brend": "Hape",
     "vendorCode": "E1011",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12178/0.jpg",
+      "/images/products/kidis_12178/2.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1011_36558.jpg",
@@ -266247,7 +267060,10 @@
     "brend": "Hape",
     "vendorCode": "E1019",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12179/0.jpg",
+      "/images/products/kidis_12179/1.jpg",
+      "/images/products/kidis_12179/2.jpg",
+      "/images/products/kidis_12179/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1019_79673.jpg",
@@ -266313,7 +267129,8 @@
     "brend": "Hape",
     "vendorCode": "E1025",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12180/0.jpg",
+      "/images/products/kidis_12180/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1025_79677.jpg",
@@ -266377,7 +267194,15 @@
     "brend": "Hape",
     "vendorCode": "E1042",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12181/0.jpg",
+      "/images/products/kidis_12181/1.jpg",
+      "/images/products/kidis_12181/2.jpg",
+      "/images/products/kidis_12181/3.jpg",
+      "/images/products/kidis_12181/4.jpg",
+      "/images/products/kidis_12181/5.jpg",
+      "/images/products/kidis_12181/6.jpg",
+      "/images/products/kidis_12181/7.jpg",
+      "/images/products/kidis_12181/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1042_27588.jpg",
@@ -266448,7 +267273,16 @@
     "brend": "Hape",
     "vendorCode": "E1056",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12184/0.jpg",
+      "/images/products/kidis_12184/1.jpg",
+      "/images/products/kidis_12184/2.jpg",
+      "/images/products/kidis_12184/3.jpg",
+      "/images/products/kidis_12184/4.jpg",
+      "/images/products/kidis_12184/5.jpg",
+      "/images/products/kidis_12184/6.jpg",
+      "/images/products/kidis_12184/7.jpg",
+      "/images/products/kidis_12184/8.jpg",
+      "/images/products/kidis_12184/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1056_27590.jpg",
@@ -266520,7 +267354,20 @@
     "brend": "Hape",
     "vendorCode": "E1057",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12185/0.jpg",
+      "/images/products/kidis_12185/1.jpg",
+      "/images/products/kidis_12185/2.jpg",
+      "/images/products/kidis_12185/3.jpg",
+      "/images/products/kidis_12185/5.jpg",
+      "/images/products/kidis_12185/6.jpg",
+      "/images/products/kidis_12185/7.jpg",
+      "/images/products/kidis_12185/8.jpg",
+      "/images/products/kidis_12185/9.jpg",
+      "/images/products/kidis_12185/10.jpg",
+      "/images/products/kidis_12185/11.jpg",
+      "/images/products/kidis_12185/12.jpg",
+      "/images/products/kidis_12185/13.jpg",
+      "/images/products/kidis_12185/14.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1057_27591.jpg",
@@ -266597,7 +267444,14 @@
     "brend": "Hape",
     "vendorCode": "E1065",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_15643/0.jpg",
+      "/images/products/kidis_15643/1.jpg",
+      "/images/products/kidis_15643/2.jpg",
+      "/images/products/kidis_15643/3.jpg",
+      "/images/products/kidis_15643/5.jpg",
+      "/images/products/kidis_15643/6.jpg",
+      "/images/products/kidis_15643/7.jpg",
+      "/images/products/kidis_15643/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1065_36906.jpg",
@@ -266668,7 +267522,11 @@
     "brend": "Hape",
     "vendorCode": "E1068",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28393/0.jpg",
+      "/images/products/kidis_28393/1.jpg",
+      "/images/products/kidis_28393/2.jpg",
+      "/images/products/kidis_28393/3.jpg",
+      "/images/products/kidis_28393/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1068_79685.jpg",
@@ -266735,7 +267593,12 @@
     "brend": "Hape",
     "vendorCode": "E1069",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28394/0.jpg",
+      "/images/products/kidis_28394/1.jpg",
+      "/images/products/kidis_28394/2.jpg",
+      "/images/products/kidis_28394/3.jpg",
+      "/images/products/kidis_28394/4.jpg",
+      "/images/products/kidis_28394/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1069_79690.jpg",
@@ -266803,7 +267666,11 @@
     "brend": "Hape",
     "vendorCode": "E1070",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28395/0.jpg",
+      "/images/products/kidis_28395/1.jpg",
+      "/images/products/kidis_28395/2.jpg",
+      "/images/products/kidis_28395/3.jpg",
+      "/images/products/kidis_28395/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1070_79696.jpg",
@@ -266870,7 +267737,11 @@
     "brend": "Hape",
     "vendorCode": "E1071",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28396/0.jpg",
+      "/images/products/kidis_28396/1.jpg",
+      "/images/products/kidis_28396/2.jpg",
+      "/images/products/kidis_28396/3.jpg",
+      "/images/products/kidis_28396/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1071_79701.jpg",
@@ -266937,7 +267808,12 @@
     "brend": "Hape",
     "vendorCode": "E1072",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28397/0.jpg",
+      "/images/products/kidis_28397/1.jpg",
+      "/images/products/kidis_28397/2.jpg",
+      "/images/products/kidis_28397/4.jpg",
+      "/images/products/kidis_28397/5.jpg",
+      "/images/products/kidis_28397/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1072_378994.jpg",
@@ -267006,7 +267882,14 @@
     "brend": "Hape",
     "vendorCode": "E1073",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28398/0.jpg",
+      "/images/products/kidis_28398/1.jpg",
+      "/images/products/kidis_28398/2.jpg",
+      "/images/products/kidis_28398/3.jpg",
+      "/images/products/kidis_28398/4.jpg",
+      "/images/products/kidis_28398/5.jpg",
+      "/images/products/kidis_28398/6.jpg",
+      "/images/products/kidis_28398/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1073_01_525581.jpg",
@@ -267076,7 +267959,13 @@
     "brend": "Hape",
     "vendorCode": "E1077",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28399/0.jpg",
+      "/images/products/kidis_28399/1.jpg",
+      "/images/products/kidis_28399/2.jpg",
+      "/images/products/kidis_28399/3.jpg",
+      "/images/products/kidis_28399/4.jpg",
+      "/images/products/kidis_28399/5.jpg",
+      "/images/products/kidis_28399/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1077_79706.jpg",
@@ -267145,7 +268034,14 @@
     "brend": "Hape",
     "vendorCode": "E1078",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28400/0.jpg",
+      "/images/products/kidis_28400/1.jpg",
+      "/images/products/kidis_28400/2.jpg",
+      "/images/products/kidis_28400/3.jpg",
+      "/images/products/kidis_28400/4.jpg",
+      "/images/products/kidis_28400/5.jpg",
+      "/images/products/kidis_28400/6.jpg",
+      "/images/products/kidis_28400/7.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1078_79713.jpg",
@@ -267215,7 +268111,16 @@
     "brend": "Hape",
     "vendorCode": "E1080",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_14978/0.jpg",
+      "/images/products/kidis_14978/1.jpg",
+      "/images/products/kidis_14978/2.jpg",
+      "/images/products/kidis_14978/3.jpg",
+      "/images/products/kidis_14978/5.jpg",
+      "/images/products/kidis_14978/6.jpg",
+      "/images/products/kidis_14978/7.jpg",
+      "/images/products/kidis_14978/9.jpg",
+      "/images/products/kidis_14978/10.jpg",
+      "/images/products/kidis_14978/11.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1080_32591.jpg",
@@ -267289,7 +268194,17 @@
     "brend": "Hape",
     "vendorCode": "E1081",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_14979/0.jpg",
+      "/images/products/kidis_14979/1.jpg",
+      "/images/products/kidis_14979/2.jpg",
+      "/images/products/kidis_14979/3.jpg",
+      "/images/products/kidis_14979/4.jpg",
+      "/images/products/kidis_14979/5.jpg",
+      "/images/products/kidis_14979/6.jpg",
+      "/images/products/kidis_14979/7.jpg",
+      "/images/products/kidis_14979/8.jpg",
+      "/images/products/kidis_14979/9.jpg",
+      "/images/products/kidis_14979/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1081_32599.jpg",
@@ -267362,7 +268277,7 @@
     "brend": "Hape",
     "vendorCode": "E1082",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_15644/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1082_36915.jpg"
@@ -267488,7 +268403,7 @@
     "brend": "Hape",
     "vendorCode": "E1086",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_15646/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1086_36917.jpg"
@@ -267551,7 +268466,7 @@
     "brend": "Hape",
     "vendorCode": "E1087",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_15647/0.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1087_36918.jpg"
@@ -267614,7 +268529,15 @@
     "brend": "Hape",
     "vendorCode": "E1090",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_15648/0.jpg",
+      "/images/products/kidis_15648/1.jpg",
+      "/images/products/kidis_15648/2.jpg",
+      "/images/products/kidis_15648/3.jpg",
+      "/images/products/kidis_15648/4.jpg",
+      "/images/products/kidis_15648/5.jpg",
+      "/images/products/kidis_15648/6.jpg",
+      "/images/products/kidis_15648/7.jpg",
+      "/images/products/kidis_15648/8.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1090_378985.jpg",
@@ -267685,7 +268608,12 @@
     "brend": "Hape",
     "vendorCode": "E1092",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28402/0.jpg",
+      "/images/products/kidis_28402/1.jpg",
+      "/images/products/kidis_28402/2.jpg",
+      "/images/products/kidis_28402/3.jpg",
+      "/images/products/kidis_28402/4.jpg",
+      "/images/products/kidis_28402/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1092_79721.jpg",
@@ -267753,7 +268681,10 @@
     "brend": "Hape",
     "vendorCode": "E1093",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28403/0.jpg",
+      "/images/products/kidis_28403/1.jpg",
+      "/images/products/kidis_28403/2.jpg",
+      "/images/products/kidis_28403/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1093_79727.jpg",
@@ -267819,7 +268750,10 @@
     "brend": "Hape",
     "vendorCode": "E1094",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28404/0.jpg",
+      "/images/products/kidis_28404/1.jpg",
+      "/images/products/kidis_28404/2.jpg",
+      "/images/products/kidis_28404/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1094_79731.jpg",
@@ -267885,7 +268819,10 @@
     "brend": "Hape",
     "vendorCode": "E1095",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28405/0.jpg",
+      "/images/products/kidis_28405/1.jpg",
+      "/images/products/kidis_28405/2.jpg",
+      "/images/products/kidis_28405/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1095_79735.jpg",
@@ -267951,7 +268888,12 @@
     "brend": "Hape",
     "vendorCode": "E1099",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28409/0.jpg",
+      "/images/products/kidis_28409/1.jpg",
+      "/images/products/kidis_28409/2.jpg",
+      "/images/products/kidis_28409/3.jpg",
+      "/images/products/kidis_28409/4.jpg",
+      "/images/products/kidis_28409/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1099_79739.jpg",
@@ -268020,7 +268962,16 @@
     "brend": "Hape",
     "vendorCode": "E1100",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_14980/0.jpg",
+      "/images/products/kidis_14980/2.jpg",
+      "/images/products/kidis_14980/3.jpg",
+      "/images/products/kidis_14980/4.jpg",
+      "/images/products/kidis_14980/5.jpg",
+      "/images/products/kidis_14980/6.jpg",
+      "/images/products/kidis_14980/7.jpg",
+      "/images/products/kidis_14980/8.jpg",
+      "/images/products/kidis_14980/9.jpg",
+      "/images/products/kidis_14980/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1100_32606.jpg",
@@ -268093,7 +269044,17 @@
     "brend": "Hape",
     "vendorCode": "E1101",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_14981/0.jpg",
+      "/images/products/kidis_14981/1.jpg",
+      "/images/products/kidis_14981/2.jpg",
+      "/images/products/kidis_14981/3.jpg",
+      "/images/products/kidis_14981/4.jpg",
+      "/images/products/kidis_14981/5.jpg",
+      "/images/products/kidis_14981/6.jpg",
+      "/images/products/kidis_14981/7.jpg",
+      "/images/products/kidis_14981/8.jpg",
+      "/images/products/kidis_14981/9.jpg",
+      "/images/products/kidis_14981/10.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1101_32613.jpg",
@@ -268166,7 +269127,13 @@
     "brend": "Hape",
     "vendorCode": "E1102",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_14982/0.jpg",
+      "/images/products/kidis_14982/1.jpg",
+      "/images/products/kidis_14982/2.jpg",
+      "/images/products/kidis_14982/3.jpg",
+      "/images/products/kidis_14982/4.jpg",
+      "/images/products/kidis_14982/5.jpg",
+      "/images/products/kidis_14982/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1102_32620.jpg",
@@ -268235,7 +269202,13 @@
     "brend": "Hape",
     "vendorCode": "E1207",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28415/0.jpg",
+      "/images/products/kidis_28415/1.jpg",
+      "/images/products/kidis_28415/2.jpg",
+      "/images/products/kidis_28415/3.jpg",
+      "/images/products/kidis_28415/4.jpg",
+      "/images/products/kidis_28415/5.jpg",
+      "/images/products/kidis_28415/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1207_379001.jpg",
@@ -268304,7 +269277,12 @@
     "brend": "Hape",
     "vendorCode": "E1208",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28416/0.jpg",
+      "/images/products/kidis_28416/1.jpg",
+      "/images/products/kidis_28416/2.jpg",
+      "/images/products/kidis_28416/3.jpg",
+      "/images/products/kidis_28416/4.jpg",
+      "/images/products/kidis_28416/5.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1208_379008.jpg",
@@ -268372,7 +269350,15 @@
     "brend": "Hape",
     "vendorCode": "E1209",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28417/0.jpg",
+      "/images/products/kidis_28417/1.jpg",
+      "/images/products/kidis_28417/2.jpg",
+      "/images/products/kidis_28417/4.jpg",
+      "/images/products/kidis_28417/5.jpg",
+      "/images/products/kidis_28417/6.jpg",
+      "/images/products/kidis_28417/7.jpg",
+      "/images/products/kidis_28417/8.jpg",
+      "/images/products/kidis_28417/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1209_379014.jpg",
@@ -268444,7 +269430,15 @@
     "brend": "Hape",
     "vendorCode": "E1210",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_28418/0.jpg",
+      "/images/products/kidis_28418/1.jpg",
+      "/images/products/kidis_28418/2.jpg",
+      "/images/products/kidis_28418/3.jpg",
+      "/images/products/kidis_28418/4.jpg",
+      "/images/products/kidis_28418/5.jpg",
+      "/images/products/kidis_28418/7.jpg",
+      "/images/products/kidis_28418/8.jpg",
+      "/images/products/kidis_28418/9.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1210_379024.jpg",
@@ -268516,7 +269510,11 @@
     "brend": "Hape",
     "vendorCode": "E1214",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_68234/0.jpg",
+      "/images/products/kidis_68234/1.jpg",
+      "/images/products/kidis_68234/2.jpg",
+      "/images/products/kidis_68234/3.jpg",
+      "/images/products/kidis_68234/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1214_01_530641.jpg",
@@ -268583,7 +269581,8 @@
     "brend": "Hape",
     "vendorCode": "E1405",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12191/0.jpg",
+      "/images/products/kidis_12191/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1405_79746.jpg",
@@ -268647,7 +269646,8 @@
     "brend": "Hape",
     "vendorCode": "E1406",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12192/0.jpg",
+      "/images/products/kidis_12192/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1406_79748.jpg",
@@ -268711,7 +269711,8 @@
     "brend": "Hape",
     "vendorCode": "E1407",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12193/0.jpg",
+      "/images/products/kidis_12193/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1407_79750.jpg",
@@ -268775,7 +269776,8 @@
     "brend": "Hape",
     "vendorCode": "E1408",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12194/0.jpg",
+      "/images/products/kidis_12194/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1408_79752.jpg",
@@ -268839,7 +269841,9 @@
     "brend": "Hape",
     "vendorCode": "E1454",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12196/0.jpg",
+      "/images/products/kidis_12196/1.jpg",
+      "/images/products/kidis_12196/2.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1454_378957.jpg",
@@ -268905,7 +269909,9 @@
     "brend": "Hape",
     "vendorCode": "E1550",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12198/0.jpg",
+      "/images/products/kidis_12198/1.jpg",
+      "/images/products/kidis_12198/2.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1550_79754.jpg",
@@ -268970,7 +269976,8 @@
     "brend": "Hape",
     "vendorCode": "E1551",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12199/0.jpg",
+      "/images/products/kidis_12199/1.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1551_79757.jpg",
@@ -269034,7 +270041,9 @@
     "brend": "Hape",
     "vendorCode": "E1601",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12200/0.jpg",
+      "/images/products/kidis_12200/1.jpg",
+      "/images/products/kidis_12200/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1601_378961.jpg",
@@ -269100,7 +270109,13 @@
     "brend": "Hape",
     "vendorCode": "E1604",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12201/0.jpg",
+      "/images/products/kidis_12201/1.jpg",
+      "/images/products/kidis_12201/2.jpg",
+      "/images/products/kidis_12201/3.jpg",
+      "/images/products/kidis_12201/4.jpg",
+      "/images/products/kidis_12201/5.jpg",
+      "/images/products/kidis_12201/6.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1604_27606.jpg",
@@ -269169,7 +270184,10 @@
     "brend": "Hape",
     "vendorCode": "E1614",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12206/0.jpg",
+      "/images/products/kidis_12206/1.jpg",
+      "/images/products/kidis_12206/2.jpg",
+      "/images/products/kidis_12206/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1614_378965.jpg",
@@ -269235,7 +270253,10 @@
     "brend": "Hape",
     "vendorCode": "E1620",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12211/0.jpg",
+      "/images/products/kidis_12211/1.jpg",
+      "/images/products/kidis_12211/2.jpg",
+      "/images/products/kidis_12211/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1620_79759.jpg",
@@ -269301,7 +270322,11 @@
     "brend": "Hape",
     "vendorCode": "E1621",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12212/0.jpg",
+      "/images/products/kidis_12212/1.jpg",
+      "/images/products/kidis_12212/2.jpg",
+      "/images/products/kidis_12212/3.jpg",
+      "/images/products/kidis_12212/4.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1621_79763.jpg",
@@ -269368,7 +270393,10 @@
     "brend": "Hape",
     "vendorCode": "E1622",
     "images": [
-      "/no-image.jpg"
+      "/images/products/kidis_12213/0.jpg",
+      "/images/products/kidis_12213/1.jpg",
+      "/images/products/kidis_12213/2.jpg",
+      "/images/products/kidis_12213/3.jpg"
     ],
     "originalImages": [
       "https://afk.ua/media/products/images/600/e1622_36561.jpg",
